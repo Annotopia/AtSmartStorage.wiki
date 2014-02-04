@@ -1,0 +1,6 @@
+Annotopia supports the notion of _Annotation Set_ as originally proposed in the Annotation Ontology model [1,2].
+ 
+> An _**Annotation Set**_  is a container of Annotation items. _Annotation Sets_ are used to organize collection of annotations and refer to them as a whole. 
+
+[1] Ciccarese P, Ocana M, Castro LJG, Das S, Clark, T. An Open Annotation Ontology for Science on Web 3.0.Highly Accessed J Biomed Semantics 2011, 2(Suppl 2):S4 (17 May 2011) [doi:10.1186/2041-1480-2-S2-S4] [(full text)](http://www.jbiomedsem.com/content/2/S2/S4)
+[2] [Annotation Ontology Archived website](http://code.google.com/p/annotation-ontology/)
