@@ -19,5 +19,5 @@ Creates a new Annotation Set.
 
 **References** <br/>
 [1] Ciccarese P, Ocana M, Castro LJG, Das S, Clark, T. An Open Annotation Ontology for Science on Web 3.0.Highly Accessed J Biomed Semantics 2011, 2(Suppl 2):S4 (17 May 2011) [doi:10.1186/2041-1480-2-S2-S4] [(full text)](http://www.jbiomedsem.com/content/2/S2/S4)<br/>
-[2] [Annotation Ontology website](http://code.google.com/p/annotation-ontology/)
+[2] [Annotation Ontology website](http://code.google.com/p/annotation-ontology/)<br/>
 [3] Sanderson R, Ciccarese P, Van de Sompel H. [Open Annotation Data Model Community Draft, 08 February 2013](http://www.openannotation.org/spec/core/)
