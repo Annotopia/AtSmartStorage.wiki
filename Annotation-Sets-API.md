@@ -26,7 +26,7 @@ GET /annotationset/<br/>
 GET /annotationset/<br/>
 { "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
 
-2) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
+3) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
 
 GET /annotationset/<br/>
 { "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
