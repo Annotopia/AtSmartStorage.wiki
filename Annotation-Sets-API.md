@@ -11,7 +11,7 @@ Parameter | Description | Default
 ----|------|----
 max |  The number of records to display per page | 10
 offset | The page to be returned | 0
-targetUrl | The URL of the document we want to retrieve the annotation for | none
+targetUrl | If specified, this will limit the results to the Annotation Set that are targeting the specified URL | none
 targetExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same)| false
 
 **POST /annotationset/**<br/>
