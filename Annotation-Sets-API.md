@@ -15,14 +15,20 @@ tgtUrl | If specified, this will limit the results to the Annotation Set that ar
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same)| false
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none
 
-Examples
-GET /annotationset/
+**Examples**<br/>
+1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
+
+GET /annotationset/<br/>
 { "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }
 
-GET /annotationset/
+2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 and the other known manifestations of the same content
+
+GET /annotationset/<br/>
 { "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
 
-GET /annotationset/
+2) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
+
+GET /annotationset/<br/>
 { "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
 
 **POST /annotationset/**<br/>
