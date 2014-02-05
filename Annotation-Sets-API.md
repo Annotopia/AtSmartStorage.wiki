@@ -2,9 +2,9 @@ Annotopia supports the notion of _Annotation Set_ as originally proposed in the 
  
 > An _**Annotation Set**_  is a container of Annotation items. _Annotation Sets_ are used to organize collection of annotations and refer to them as a whole. Sets are particularly helpful when resources are heavily annotated as they allow to select which items to show/hide. Sets are also used to implement access control as they can be declared public, private or accessible to groups of individuals [1].
 
-### REST API v0.1
+## REST API v0.1
 
-**GET /annotationset/**<br/>
+## GET /annotationset/
 Returns the list of available Annotation Sets.
 
 Parameter | Description | Default
@@ -15,7 +15,7 @@ tgtUrl | If specified, this will limit the results to the Annotation Set that ar
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same)| false
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none
 
-**Examples**<br/>
+### Examples
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
 
 GET /annotationset/<br/>
@@ -31,7 +31,7 @@ GET /annotationset/<br/>
 GET /annotationset/<br/>
 { "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
 
-**POST /annotationset/**<br/>
+## POST /annotationset/
 Creates a new Annotation Set.
 
 **References** <br/>
