@@ -9,7 +9,7 @@ Returns the list of available Annotation Sets.
 
 Parameter | Description | Default
 ----|------|----
-**apikey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
 max |  The number of records to display per page  | 10
 offset | The page to be returned  | 0
 tgtUrl | If specified, this will limit the results to the Annotation Set that are targeting the specified URL | none
