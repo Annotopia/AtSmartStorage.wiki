@@ -7,6 +7,11 @@ Annotopia supports the notion of _Annotation Set_ as originally proposed in the 
 **GET /annotationset/**<br/>
 Returns the list of available Annotation Sets.
 
+Parameter | Description | Default
+----|------|----
+max |  The number of records to display per page | 10
+offset | The page to be returned | 0
+
 **POST /annotationset/**<br/>
 Creates a new Annotation Set.
 
