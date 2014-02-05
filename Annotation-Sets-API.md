@@ -16,6 +16,7 @@ tgtExt | If true the results will include annotations of the same content but di
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none
 
 ### Examples
+
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
 
 GET /annotationset/<br/>
