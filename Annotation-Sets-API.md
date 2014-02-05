@@ -21,17 +21,17 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
 
 GET /annotationset/<br/>
-{ "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }
+{ "apiKey":"<someapikey>" , "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }
 
 2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 and the other known manifestations of the same content
 
 GET /annotationset/<br/>
-{ "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
+{ "apiKey":"<someapikey>" , "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
 
 3) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
 
 GET /annotationset/<br/>
-{ "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
+{ "apiKey":"<someapikey>" , "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
 
 ## POST /annotationset/
 Creates a new Annotation Set.
