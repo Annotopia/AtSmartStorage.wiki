@@ -16,6 +16,16 @@ tgtUrl | If specified, this will limit the results to the Annotation Set that ar
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none
 
+### Results format
+
+    {
+        "status": "success",
+        "result": {
+           ... results ...
+        },
+        "duration": "604ms"
+    }
+
 ### Examples
 
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
