@@ -23,6 +23,8 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
         "result": {
             "duration": "57ms",   // Total duration of the task
             "total": "0",         // Total items in the repository
+            "offset": "0",        // Current result page
+            "max": "10",          // Max results per page
             "items": [
                 ... items ...     // Items page
             ]
