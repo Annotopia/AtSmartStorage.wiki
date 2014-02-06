@@ -26,7 +26,7 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
             "offset": "0",        // Current result page
             "max": "10",          // Max results per page
             "items": [
-                ... items ...     // Items page
+                ... items ...     // Page items in JSON-LD format
             ]
         }
     }
