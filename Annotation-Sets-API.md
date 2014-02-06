@@ -20,9 +20,12 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 
     {
         "status": "success",
-        "duration": "604ms",
         "result": {
-           ... results ...
+            "duration": "57ms",   // Total duration of the task
+            "total": "0",         // Total items in the repository
+            "items": [
+                ... items ...     // Items page
+            ]
         }
     }
 
