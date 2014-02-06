@@ -20,10 +20,10 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 
     {
         "status": "success",
+        "duration": "604ms",
         "result": {
            ... results ...
-        },
-        "duration": "604ms"
+        }
     }
 
 ### Examples
