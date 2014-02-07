@@ -64,7 +64,7 @@ set |  The Annotation Set content  | **Required**
             "duration": "57ms",   // Total duration of the task
             "total": "0",         // Total saved items
             "items": [
-                ... items ...     // Page items in JSON-LD format
+                ... items ...     // Saved items with updated IDs
             ]
         }
     }
