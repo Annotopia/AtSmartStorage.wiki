@@ -51,6 +51,11 @@ GET /annotationset/<br/>
 ## POST /annotationset/
 Creates a new Annotation Set.
 
+Parameter | Description | Default
+----|------|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
+set |  The Annotation Set content  | **Required** 
+
 **References** <br/>
 [1] Ciccarese P, Ocana M, Castro LJG, Das S, Clark, T. An Open Annotation Ontology for Science on Web 3.0.Highly Accessed J Biomed Semantics 2011, 2(Suppl 2):S4 (17 May 2011) [doi:10.1186/2041-1480-2-S2-S4] [(full text)](http://www.jbiomedsem.com/content/2/S2/S4)<br/>
 [2] [Annotation Ontology website](http://code.google.com/p/annotation-ontology/)<br/>
