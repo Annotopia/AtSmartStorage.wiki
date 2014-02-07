@@ -57,6 +57,17 @@ Parameter | Description | Default
 
 ### Results format
     {
+        "@graph" : [ {
+            "@id" : "http://www.example.org/ann1",
+            "@type" : "http://www.w3.org/ns/oa#Annotation",
+            "http://www.w3.org/ns/oa#hasBody" : {
+                "@id" : "http://www.example.org/body1"
+            },
+            "http://www.w3.org/ns/oa#hasTarget" : {
+                "@id" : "http://www.example.org/target1"
+            }
+        } ],
+        "@id" : "http://example.org/graphs/85"
     }
 
 ## POST /annotationset/
