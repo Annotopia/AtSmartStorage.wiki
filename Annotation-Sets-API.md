@@ -55,6 +55,10 @@ Parameter | Description | Default
 ----|------|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
 
+### Results format
+    {
+    }
+
 ## POST /annotationset/
 Creates a new Annotation Set.
 
