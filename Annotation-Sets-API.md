@@ -56,6 +56,9 @@ Parameter | Description | Default
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
 
 ### Results format
+
+**Note**: the result below is displaying a very minimum amount of Annotation info for brevity.
+
     {
         "@graph" : [ {
             "@id" : "http://www.example.org/ann1",
