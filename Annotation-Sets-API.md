@@ -48,6 +48,13 @@ GET /annotationset/<br/>
 GET /annotationset/<br/>
 { "apiKey":"testkey" , "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
 
+## GET /annotationset/{id}
+Returns the requested Annotation Set.
+
+Parameter | Description | Default
+----|------|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
+
 ## POST /annotationset/
 Creates a new Annotation Set.
 
