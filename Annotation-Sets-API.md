@@ -70,7 +70,7 @@ Parameter | Description | Default
                 "@id" : "http://www.example.org/target1"
             }
         } ],
-        "@id" : "http://example.org/graphs/85"
+        "@id" : "http://example.org/annotationset/85"
     }
 
 ## POST /annotationset/
