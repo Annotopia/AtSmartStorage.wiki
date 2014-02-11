@@ -52,9 +52,9 @@ GET /annotationset/<br/>
 ## GET /annotationset/{id}
 Returns the requested Annotation Set.
 
-Parameter | Description | Default
-----|------|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
+Parameter | Description | Default | Impl
+----|------|----|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | yes
 
 ### Results format
 
@@ -77,10 +77,10 @@ Parameter | Description | Default
 ## POST /annotationset/
 Creates a new Annotation Set.
 
-Parameter | Description | Default
-----|------|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** 
-set |  The Annotation Set content  | **Required** 
+Parameter | Description | Default | Impl
+----|------|----|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | no
+set |  The Annotation Set content  | **Required** | no
 
 ### Results format
 
