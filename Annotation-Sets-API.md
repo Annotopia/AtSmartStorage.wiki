@@ -20,7 +20,9 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 ### Results format
 
 #### Success (200)
-    ## results
+   
+With Results
+
     {
         "status": "results",
         "result": {
@@ -34,7 +36,8 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
         }
     }
 
-    ## no results
+No Results
+
     {
          "status":"empty",
          "message":"No results with the chosen criteria" , 
@@ -50,13 +53,15 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 
 #### Rejected (401)
 
-    ## Missing API key
+Missing API key
+
     {
          "status":"rejected",
          "message":"Api Key missing or invalid"
     }
 
-    ## Wrong pagination
+Wrong pagination
+
     {
          "status":"rejected",
          "duration":"31ms",
