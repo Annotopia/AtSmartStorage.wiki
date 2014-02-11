@@ -90,6 +90,7 @@ Parameter | Description | Default | Impl
 
 **Note**: the result below is displaying a very minimum amount of Annotation info for brevity.
 
+    ## Success
     {
         "@graph" : [ {
             "@id" : "http://www.example.org/ann1",
