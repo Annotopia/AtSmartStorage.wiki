@@ -39,7 +39,7 @@ With Results
 No Results
 
     {
-         "status":"empty",
+         "status":"nocontent",
          "message":"No results with the chosen criteria" , 
          "result": {
               "total":"0", 
@@ -130,6 +130,10 @@ set |  The Annotation Set content  | **Required** | no
 
 ### Results format
 
+#### Success (200)
+
+Saved
+
     {
         "status": "success",
         "result": {
@@ -139,6 +143,14 @@ set |  The Annotation Set content  | **Required** | no
                 ... items ...     // Saved items with updated IDs
             ]
         }
+    }
+
+No content
+
+    {
+        "status":"nocontent",
+        "duration":"1ms",
+        "message":"The request does not carry the payload or payload cannot be read"
     }
 
 **References** <br/>
