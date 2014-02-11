@@ -19,8 +19,10 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
 
 ### Results format
 
+#### Success (200)
+    ## results
     {
-        "status": "success",
+        "status": "results",
         "result": {
             "duration": "57ms",   // Total duration of the task
             "total": "0",         // Total items in the repository
@@ -32,6 +34,34 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
         }
     }
 
+    ## no results
+    {
+         "status":"empty",
+         "message":"No results with the chosen criteria" , 
+         "result": {
+              "total":"0", 
+              "pages":"0", 
+              "duration": "15ms", 
+              "offset": "0", 
+              "max": "1", 
+              "items":[]
+          } 
+    }
+
+#### Rejected (401)
+
+    ## Missing API key
+    {
+         "status":"rejected",
+         "message":"Api Key missing or invalid"
+    }
+
+    ## Wrong pagination
+    {
+         "status":"rejected",
+         "message":"The requested page 2 does not exist, the page index limit is 1"
+    }
+    
 ### Examples
 
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
