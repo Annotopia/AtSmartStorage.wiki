@@ -59,6 +59,7 @@ tgtIds | If specified, this will limit the results to the Annotation Set that ar
     ## Wrong pagination
     {
          "status":"rejected",
+         "duration":"31ms",
          "message":"The requested page 2 does not exist, the page index limit is 1"
     }
     
@@ -104,6 +105,14 @@ Parameter | Description | Default | Impl
             }
         } ],
         "@id" : "http://annotopiaserver.org/annotationset/85"
+    }
+
+#### Not found (404)
+
+    {
+        "status":"notfound",
+        "message":"The requested resource http://localhost:8080/AtSmartStorage/annotationset/86 has not been found",
+        "duration":"31ms"
     }
 
 ## POST /annotationset/
