@@ -129,8 +129,7 @@ Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | no
 set |  The Annotation Set content  | **Required** | no
-flavor | If specified, this will influence the validation process. | OA format | no
-validation | If true the annotation will go through the validation process before being stored | none | no
+validation | If defined the annotation will go through the appropriate validation algorithm before being stored | OFF | no
 
 ### Results format
 
