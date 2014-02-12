@@ -9,7 +9,7 @@ Returns the list of available Annotation Sets.
 
 Parameter | Description | Default | Impl 
 ----|------|----|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | **yes**
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 max |  The number of records to display per page  | 10 | yes
 offset | The page to be returned  | 0 | yes
 tgtUrl | If specified, this will limit the results to the Annotation Set that are targeting the specified URL | none | yes
@@ -91,7 +91,7 @@ Returns the requested Annotation Set.
 
 Parameter | Description | Default | Impl
 ----|------|----|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | **yes**
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 flavor | If specified, this will influence the returned format. | OA format | no
 
 ### Results format
@@ -127,8 +127,8 @@ Creates a new Annotation Set.
 
 Parameter | Description | Default | Impl
 ----|------|----|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **Required** | **yes**
-**set** |  **The Annotation Set content**  | **Required** | **yes**
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+**set** |  **The Annotation Set content**  | **REQUIRED** | **YES**
 validate | If defined the annotation will go through the appropriate validation algorithm before being stored | OFF | no
 
 ### Results format
