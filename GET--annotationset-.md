@@ -1,0 +1,82 @@
+Returns the list of available Annotation Sets.
+
+Parameter | Description | Default | Impl 
+----|------|----|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+max |  The number of records to display per page  | 10 | yes
+offset | The page to be returned  | 0 | yes
+tgtUrl | If specified, this will limit the results to the Annotation Set that are targeting the specified URL | none | yes
+tgtFgt | If true, this will include in the results the Annotation Set that are targeting a fragment of the specified URL | true | yes
+tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false | no
+tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
+flavor | If specified, this will influence the returned format. | OA | no
+
+Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
+
+### Results format
+
+#### Success (200)
+   
+With Results
+
+    {
+        "status": "results",
+        "result": {
+            "duration": "57ms",   // Total duration of the task
+            "total": "0",         // Total items in the repository
+            "offset": "0",        // Current result page
+            "max": "10",          // Max results per page
+            "items": [
+                ... items ...     // Page items in JSON-LD format
+            ]
+        }
+    }
+
+No Results
+
+    {
+         "status":"nocontent",
+         "message":"No results with the chosen criteria" , 
+         "result": {
+              "total":"0", 
+              "pages":"0", 
+              "duration": "15ms", 
+              "offset": "0", 
+              "max": "1", 
+              "items":[]
+          } 
+    }
+
+#### Rejected (401)
+
+Missing API key
+
+    {
+         "status":"rejected",
+         "message":"Api Key missing or invalid"
+    }
+
+Wrong pagination
+
+    {
+         "status":"rejected",
+         "duration":"31ms",
+         "message":"The requested page 2 does not exist, the page index limit is 1"
+    }
+    
+### Examples
+
+1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
+
+GET /annotationset/<br/>
+{ "apiKey":"testkey" , "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }
+
+2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 and the other known manifestations of the same content
+
+GET /annotationset/<br/>
+{ "apiKey":"testkey" , "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
+
+3) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
+
+GET /annotationset/<br/>
+{ "apiKey":"testkey" , "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
