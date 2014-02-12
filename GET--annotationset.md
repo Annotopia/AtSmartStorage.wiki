@@ -70,6 +70,12 @@ Wrong pagination
 ### Testing Examples
 **Note**. The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
 
+1) Returns 10 Annotation Sets
+
+    curl -i -X POST http://localhost:8080/AtSmartStorage/annotationset \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey"}'
+
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
 
 GET /annotationset/<br/>
