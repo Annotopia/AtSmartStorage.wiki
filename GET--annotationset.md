@@ -68,8 +68,9 @@ Wrong pagination
     }
     
 ### Testing Examples
-**Note 1**. The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
-**Note 2**. For the following curls commands to work it is also necessary to enable the api key '_testkey_'
+**Notes**
+* The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
+* For the following curls commands to work it is also necessary to enable the api key '_testkey_'
 
 1) Returns 10 Annotation Sets
 
