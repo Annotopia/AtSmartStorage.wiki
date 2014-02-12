@@ -76,7 +76,13 @@ Wrong pagination
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey"}'
 
-2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 or any of its fragments
+2) Returns 20 Annotation Sets
+
+    curl -i -X POST http://localhost:8080/AtSmartStorage/annotationset \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey","max":"20"}'
+
+3) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 or any of its fragments
 
     curl -i -X POST http://localhost:8080/AtSmartStorage/annotationset \
         --header "Content-Type: application/json" \
