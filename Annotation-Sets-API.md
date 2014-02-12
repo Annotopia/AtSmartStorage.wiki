@@ -18,6 +18,8 @@ tgtExt | If true the results will include annotations of the same content but di
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
 flavor | If specified, this will influence the returned format. | OA | no
 
+More: [GET /annotationset/](GET--annotationset)
+
 ## GET /annotationset/{id}
 Returns the requested Annotation Set.
 
@@ -25,6 +27,8 @@ Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 flavor | If specified, this will influence the returned format. | OA | no
+
+More: [GET /annotationset/{id}](GET--annotationset-{id})
 
 ## POST /annotationset/
 Creates a new Annotation Set.
@@ -36,6 +40,7 @@ Parameter | Description | Default | Impl
 validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
 flavor | If specified, this will influence the returned format. | OA | no
 
+More: [POST /annotationset/](POST-annotationset)
 
 **References** <br/>
 [1] Ciccarese P, Ocana M, Castro LJG, Das S, Clark, T. An Open Annotation Ontology for Science on Web 3.0.Highly Accessed J Biomed Semantics 2011, 2(Suppl 2):S4 (17 May 2011) [doi:10.1186/2041-1480-2-S2-S4] [(full text)](http://www.jbiomedsem.com/content/2/S2/S4)<br/>
