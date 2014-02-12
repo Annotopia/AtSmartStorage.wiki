@@ -1,4 +1,6 @@
 ## GET /annotationset/
+
+### Description
 Returns the list of available Annotation Sets.
 
 Parameter | Description | Default | Impl 
@@ -65,7 +67,8 @@ Wrong pagination
          "message":"The requested page 2 does not exist, the page index limit is 1"
     }
     
-### Examples
+### Testing Examples
+**Note**. The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
 
 1) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
 
