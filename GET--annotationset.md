@@ -94,7 +94,7 @@ Wrong pagination
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }'
 
-4) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 but NOT any of its fragments
+5) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 but NOT any of its fragments
 
     curl -i -X POST http://localhost:8080/AtSmartStorage/annotationset \
         --header "Content-Type: application/json" \
