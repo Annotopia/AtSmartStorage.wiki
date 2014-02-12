@@ -76,18 +76,8 @@ Wrong pagination
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey"}'
 
-2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4
+2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 or any of its fragments
 
     curl -i -X POST http://localhost:8080/AtSmartStorage/annotationset \
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }'
-
-2) Returns 10 Annotation Sets targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 and the other known manifestations of the same content
-
-GET /annotationset/<br/>
-{ "apiKey":"testkey" , "tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" , "tgtExt":"true" }
-
-3) Returns 10 Annotation Sets targeting the resource identified by the PubMed Central Id 'PMC3102893' and the other manifestations of the same content
-
-GET /annotationset/<br/>
-{ "apiKey":"testkey" , "tgtIds":[{"pmcid":"PMC3102893"}] , "tgtExt":"true" }
