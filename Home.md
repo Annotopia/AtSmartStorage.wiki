@@ -3,6 +3,8 @@
 * [Annotation](Annotation-API)
   * [GET /annotation/](GET--annotation)
   * [GET /annotation/{id}](GET--annotation-{id})
+  * [POST /annotation/](POST-annotation)
+
 
 
 
