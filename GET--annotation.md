@@ -29,9 +29,21 @@ With Results
             "total": "0",         // Total items in the repository
             "offset": "0",        // Current result page
             "max": "10",          // Max results per page
-            "items": [
-                ... items ...     // Page items in JSON-LD format
-            ]
+            "items": [            // Items in JSON-LD format 
+                {
+                    "@graph" : [ {
+                         "@id" : "http://localhost:8080/s/annotation/001",
+                         "@type" : "http://www.w3.org/ns/oa#Annotation",
+                         "http://www.w3.org/ns/oa#hasBody" : {
+                             "@id" : "http://www.paolociccarese.info/"
+                         },
+                         "http://www.w3.org/ns/oa#hasTarget" : {
+                             "@id" : "http://www.jbiomedsem.com/content/2/S2/S4"
+                         }
+                    }],
+                    "@id" : "http://localhost:8080/s/annotationgraph/001"
+                }
+           ]
         }
     }
 
