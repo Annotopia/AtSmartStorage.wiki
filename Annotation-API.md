@@ -28,7 +28,7 @@ flavor | If specified, this will influence the returned format. | OA | no
 
 More: [GET /annotation/{id}](GET--annotation-{id})
 
-## PUT /annotationset/{id}
+## PUT /annotation/{id}
 Updates an existing Annotations.
 
 Parameter | Description | Default | Impl
@@ -38,7 +38,7 @@ Parameter | Description | Default | Impl
 validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
 flavor | If specified, this will influence the validation process. | OA | no
 
-More: [POST /annotation/](PUT-annotation)
+More: [PUT /annotation/](PUT-annotation)
 
 ## POST /annotation/
 Creates a new Annotation.
