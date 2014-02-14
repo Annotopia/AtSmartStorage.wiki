@@ -30,7 +30,7 @@ flavor | If specified, this will influence the returned format. | OA | no
 
 More: [GET /annotationset/{id}](GET--annotationset-{id})
 
-## PUT /annotationset/
+## PUT /annotationset/{id}
 Updates an existing Annotation Set.
 
 Parameter | Description | Default | Impl
