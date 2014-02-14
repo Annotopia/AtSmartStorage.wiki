@@ -6,5 +6,6 @@
   * [POST /annotationset/](POST-annotationset)
 
 * [Annotation](Annotation-API)
+  * [GET /annotation/](GET--annotation)
 
 * [Document](Document-API)
