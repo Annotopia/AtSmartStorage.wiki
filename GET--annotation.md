@@ -20,6 +20,12 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 #### Success (200)
    
+Example
+
+    curl -i -X GET http://localhost:8080/s/annotation/001 \
+         --header "Content-Type: application/json" \
+         --data '{"apiKey":"testkey"}' \
+
 With Results
 
     {
