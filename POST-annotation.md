@@ -21,8 +21,8 @@ Saved
         "result": {
             "duration": "57ms",   // Total duration of the task
             "total": "0",         // Total saved items
-            "items": [
-                ... items ...     // Saved items with updated IDs
+            "item": [
+                ... item ...     // Saved item with updated IDs
             ]
         }
     }
