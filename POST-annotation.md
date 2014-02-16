@@ -16,8 +16,10 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 Example
 
-
-
+    curl -i http://localhost:8080/s/annotation 
+        -X POST
+        -H "Content-Type: application/json" 
+        -d '{"apiKey":"testkey", "validate":"ON", "flavor":"OA", "item":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json" ,"@graph" : [ {"@id" : "http://www.example.org/ann1","@type" : "http://www.w3.org/ns/oa#Annotation","http://www.w3.org/ns/oa#hasBody" : {"@type" : ["cnt:ContentAsText", "dctypes:Text"],"cnt:chars": "content","dc:format": "text/plain"},"http://www.w3.org/ns/oa#hasTarget" : "http://www.example.org/target3"} ],"@id" : "http://annotopiaserver.org/annotationset/92"}}'
 
 Saved
 
