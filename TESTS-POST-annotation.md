@@ -143,6 +143,24 @@ Result (success 200)
         ]
     }}
 
+**Note that** 
+
+1) The following URNs have been swapped with persistent URIs (where localhost would be your server name):
+
+    urn:temp:7    --> http://localhost:8080/s/annotation/F3112EF0-0BF2-4389-9565-3DE58235B87A
+    urn:temp:8    --> http://localhost:8080/s/resource/DB4EE16D-CF09-4EAF-8066-4D06559CD5A0
+    
+2) The provenance properties below have been injected by the server for the Annotation item:
+ 
+    // Creation date on the server
+    "http://purl.org/pav/createdAt": "2014-02-17T12:44:51EST"               
+    // Last update on the server (updated after edits)
+    "http://purl.org/pav/lastUpdatedOn": "2014-02-17T12:44:51EST"
+
+3) The Annotation has been wrapped in a Named Graph 
+
+    Graph URI      --> http://localhost:8080/s/graph/B9678873-DC53-4D1E-B7C8-886694618ED0
+
 #### Highlight on a text fragment (no graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
