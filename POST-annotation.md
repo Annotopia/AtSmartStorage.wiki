@@ -79,7 +79,14 @@ Where the item of the above example becomes:
         "@id": "http://localhost:8080/s/graph/8059B1A1-690B-4003-B0F3-1C1260BE0A47"
     }
 
-No content
+If data is not included or if the data don't contain any annotations:
+
+    curl -i http://localhost:8080/s/annotation \
+        -X POST \
+        -H "Content-Type: application/json" \
+        -d '{"apiKey":"testkey", "validate":"ON", "flavor":"OA", "item":{}}'
+
+Returns: No content
 
     {
         "status":"nocontent",
