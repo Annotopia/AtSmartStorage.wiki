@@ -77,7 +77,7 @@ Result (Sucess)<br/>
 
 **Note that** 
 
-1) The following URNs have been swapped with persistent URIs (where localhost would be your server name)
+1) The following URNs have been swapped with persistent URIs (where localhost would be your server name):
 
     urn:temp:7    --> http://localhost:8080/s/annotation/457DB8F2-ECCF-46E8-9B57-60E161BCC04C
     urn:temp:8    --> http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D
@@ -90,3 +90,8 @@ Result (Sucess)<br/>
     // Last update on the server (updated after edits)
     "http://purl.org/pav/lastUpdatedOn": "2014-02-17T10:37:51EST"
 
+3) The motivation for the annotation is set to 'highlighting':
+
+    "http://www.w3.org/ns/oa#motivatedBy": {
+        "@id": "http://www.w3.org/ns/oa#highlighting"
+    }
