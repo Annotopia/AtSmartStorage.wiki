@@ -41,7 +41,8 @@ Result (Success 200)
                         "@type": "http://xmlns.com/foaf/0.1/Person",
                         "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
                     }
-                ]
+                ],
+                "@id" : "http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708545"
             }
         ]
     }}
@@ -58,6 +59,10 @@ Result (Success 200)
     "http://purl.org/pav/createdAt": "2014-02-17T11:06:56EST"                   
     // Last update on the server (updated after edits)
     "http://purl.org/pav/lastUpdatedOn": "2014-02-17T11:06:56EST"
+
+3) The Annotation has been wrapped in a Named Graph 
+
+    Graph URI      --> http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708545
 
 #### Comment on a text fragment (no graph)
 
@@ -111,7 +116,8 @@ Result (success 200)
                         "@id": "http://paolociccarese.info",
                         "@type": "http://purl.org/dc/dcmitype/Text"
                     }
-                ]
+                ],
+                "@id" : "http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708555"
             }
         ]
     }}
@@ -129,3 +135,7 @@ Result (success 200)
     "http://purl.org/pav/createdAt" : "2014-02-17T11:42:21EST"                   
     // Last update on the server (updated after edits)
     "http://purl.org/pav/lastUpdatedOn" : "2014-02-17T11:42:21EST"
+
+3) The Annotation has been wrapped in a Named Graph 
+
+    Graph URI      --> http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708555
