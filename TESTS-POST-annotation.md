@@ -26,13 +26,6 @@
         -d '{"apiKey":"testkey", "item":{"@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@graph": [{"@id": "urn:temp:6","@type": "rdf:Graph","@graph": {"@id": "urn:temp:7","@type": "oa:Annotation","motivatedBy":"oa:highlighting","hasTarget": {"@id": "urn:temp:8","@type": "oa:SpecificResource","hasSelector": {"@type": "oa:TextQuoteSelector","exact":"senior scientist and software engineer","prefix":"I am a","suffix":", working in the bio-medical informatics field since the year 2000"},"hasSource": {"@id": "http://paolociccarese.info","@type": "dctypes:Text"}}}}]}}'
 
 Result (Sucess)<br/>
-Note that the following URNs have been swapped with URIs
-
-    urn:temp:7    --> http://localhost:8080/s/annotation/457DB8F2-ECCF-46E8-9B57-60E161BCC04C
-    urn:temp:8    --> http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D
-    default graph --> http://localhost:8080/s/graph/5631B34D-9AB1-4D92-B1BB-CAA79299E032
-
-Here is the full result: 
 
     {
     "status": "saved",
@@ -80,4 +73,20 @@ Here is the full result:
             }
         ]
     }}
+
+
+**Note that** 
+
+1) The following URNs have been swapped with persistent URIs (where localhost would be your server name)
+
+    urn:temp:7    --> http://localhost:8080/s/annotation/457DB8F2-ECCF-46E8-9B57-60E161BCC04C
+    urn:temp:8    --> http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D
+    default graph --> http://localhost:8080/s/graph/5631B34D-9AB1-4D92-B1BB-CAA79299E032
+
+2) The provenance properties below have been injected by the server for the Annotation item:
+ 
+    // Creation date on the server
+    "http://purl.org/pav/createdAt": "2014-02-17T10:37:51EST"
+    // Last update on the server (updated after edits)
+    "http://purl.org/pav/lastUpdatedOn": "2014-02-17T10:37:51EST"
 
