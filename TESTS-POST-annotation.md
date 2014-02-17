@@ -28,16 +28,16 @@
 Result (Sucess)<br/>
 Note that the following URNs have been swapped with URIs
 
-    urn:temp:7    --> http://localhost:8080/s/annotation/C63A00EF-60AD-487B-84A7-1E5620F11CEA
-    urn:temp:8    --> http://localhost:8080/s/resource/90F17B3B-5E91-4E9A-9EDA-50EBF0A69CF9
-    default graph --> http://localhost:8080/s/graph/F908671D-EC2F-43F6-A82E-125B7F118519
+    urn:temp:7    --> http://localhost:8080/s/annotation/457DB8F2-ECCF-46E8-9B57-60E161BCC04C
+    urn:temp:8    --> http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D
+    default graph --> http://localhost:8080/s/graph/5631B34D-9AB1-4D92-B1BB-CAA79299E032
 
 Here is the full result: 
 
     {
     "status": "saved",
     "result": {
-        "duration": "133ms",
+        "duration": "165ms",
         "item": [
             {
                 "@graph": [
@@ -53,22 +53,19 @@ Here is the full result:
                         "@type": "http://purl.org/dc/dcmitype/Text"
                     },
                     {
-                        "@id": "http://localhost:8080/s/annotation/C63A00EF-60AD-487B-84A7-1E5620F11CEA",
+                        "@id": "http://localhost:8080/s/annotation/457DB8F2-ECCF-46E8-9B57-60E161BCC04C",
                         "@type": "http://www.w3.org/ns/oa#Annotation",
-                        "http://purl.org/pav/createdAt": "2014-02-17T10:32:09EST",
-                        "http://purl.org/pav/lastUpdatedOn": "2014-02-17T10:32:09EST",
-                        "http://www.w3.org/ns/oa#hasBody": {
-                            "@id": "urn:temp:5"
-                        },
+                        "http://purl.org/pav/createdAt": "2014-02-17T10:37:51EST",
+                        "http://purl.org/pav/lastUpdatedOn": "2014-02-17T10:37:51EST",
                         "http://www.w3.org/ns/oa#hasTarget": {
-                            "@id": "http://localhost:8080/s/resource/90F17B3B-5E91-4E9A-9EDA-50EBF0A69CF9"
+                            "@id": "http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D"
                         },
                         "http://www.w3.org/ns/oa#motivatedBy": {
                             "@id": "http://www.w3.org/ns/oa#highlighting"
                         }
                     },
                     {
-                        "@id": "http://localhost:8080/s/resource/90F17B3B-5E91-4E9A-9EDA-50EBF0A69CF9",
+                        "@id": "http://localhost:8080/s/resource/F4932778-ABDC-4B52-8EDE-E7556017CD9D",
                         "@type": "http://www.w3.org/ns/oa#SpecificResource",
                         "http://www.w3.org/ns/oa#hasSelector": {
                             "@id": "_:b0"
@@ -78,7 +75,7 @@ Here is the full result:
                         }
                     }
                 ],
-                "@id": "http://localhost:8080/s/graph/F908671D-EC2F-43F6-A82E-125B7F118519",
+                "@id": "http://localhost:8080/s/graph/5631B34D-9AB1-4D92-B1BB-CAA79299E032",
                 "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Graph"
             }
         ]
