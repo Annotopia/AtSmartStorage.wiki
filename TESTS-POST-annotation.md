@@ -65,5 +65,67 @@ Result (Success 200)
 
     curl -i -X POST http://localhost:8080/s/annotation \
     -H "Content-Type: application/json" \
-    -d '{"apiKey": "testkey","item": {"@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id": "urn:temp:7","@type": "oa:Annotation","motivatedBy": "oa:highlighting","hasTarget": {"@id": "urn:temp:8","@type": "oa:SpecificResource","hasSelector": {"@type": "oa:TextQuoteSelector","exact": "senior scientist and software engineer", "prefix": "I am a","suffix": ", working in the bio-medical informatics field since the year 2000"},"hasSource": {"@id": "http://paolociccarese.info","@type": "dctypes:Text"}}}}'
+    -d '{"apiKey": "testkey","item": {"@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id": "urn:temp:7","@type": "oa:Annotation","motivatedBy": "oa:highlighting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST","hasTarget": {"@id": "urn:temp:8","@type": "oa:SpecificResource","hasSelector": {"@type": "oa:TextQuoteSelector","exact": "senior scientist and software engineer", "prefix": "I am a","suffix": ", working in the bio-medical informatics field since the year 2000"},"hasSource": {"@id": "http://paolociccarese.info","@type": "dctypes:Text"}}}}'
 
+Result (success 200)
+
+    {
+    "status": "saved",
+    "result": {
+        "duration": "86ms",
+        "item": [
+            {
+                "@context": {...},
+                "@graph": [
+                    {
+                        "@id": "_:b0",
+                        "@type": "http://www.w3.org/ns/oa#TextQuoteSelector",
+                        "http://www.w3.org/ns/oa#exact": "senior scientist and software engineer",
+                        "http://www.w3.org/ns/oa#prefix": "I am a",
+                        "http://www.w3.org/ns/oa#suffix": ", working in the bio-medical informatics field since the year 2000"
+                    },
+                    {
+                        "@id": "http://localhost:8080/s/annotation/8D99FE52-969A-458E-BDFA-4C50A5880C4F",
+                        "@type": "http://www.w3.org/ns/oa#Annotation",
+                        "http://purl.org/pav/createdAt": "2014-02-17T11:42:21EST",
+                        "http://purl.org/pav/lastUpdatedOn": "2014-02-17T11:42:21EST",
+                        "http://www.w3.org/ns/oa#annotatedAt": "2014-02-17T09:46:11EST",
+                        "annotatedBy": "http://orcid.org/0000-0002-5156-2703",
+                        "hasTarget": "http://localhost:8080/s/resource/6B08BF33-05B7-4B0E-A5CB-AE9890FE8335",
+                        "motivatedBy": "http://www.w3.org/ns/oa#highlighting",
+                        "http://www.w3.org/ns/oa#serializedAt": "2014-02-17T09:46:51EST",
+                        "serializedBy": "urn:application:domeo"
+                    },
+                    {
+                        "@id": "http://localhost:8080/s/resource/6B08BF33-05B7-4B0E-A5CB-AE9890FE8335",
+                        "@type": "http://www.w3.org/ns/oa#SpecificResource",
+                        "hasSelector": "_:b0",
+                        "hasSource": "http://paolociccarese.info"
+                    },
+                    {
+                        "@id": "http://orcid.org/0000-0002-5156-2703",
+                        "@type": "http://xmlns.com/foaf/0.1/Person",
+                        "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+                    },
+                    {
+                        "@id": "http://paolociccarese.info",
+                        "@type": "http://purl.org/dc/dcmitype/Text"
+                    }
+                ]
+            }
+        ]
+    }}
+
+**Note that** 
+
+1) The following URNs have been swapped with persistent URIs (where localhost would be your server name):
+
+    urn:temp:7    --> http://localhost:8080/s/annotation/8D99FE52-969A-458E-BDFA-4C50A5880C4F
+    urn:temp:8    --> http://localhost:8080/s/resource/6B08BF33-05B7-4B0E-A5CB-AE9890FE8335
+
+2) The provenance properties below have been injected by the server for the Annotation item:
+ 
+    // Creation date on the server
+    "http://purl.org/pav/createdAt" : "2014-02-17T11:42:21EST"                   
+    // Last update on the server (updated after edits)
+    "http://purl.org/pav/lastUpdatedOn" : "2014-02-17T11:42:21EST"
