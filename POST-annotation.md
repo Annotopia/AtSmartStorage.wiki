@@ -16,10 +16,34 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 Example
 
-    curl -i http://localhost:8080/s/annotation 
-        -X POST
-        -H "Content-Type: application/json" 
+    curl -i http://localhost:8080/s/annotation \
+        -X POST \
+        -H "Content-Type: application/json" \
         -d '{"apiKey":"testkey", "validate":"ON", "flavor":"OA", "item":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json" ,"@graph" : [ {"@id" : "http://www.example.org/ann1","@type" : "http://www.w3.org/ns/oa#Annotation","http://www.w3.org/ns/oa#hasBody" : {"@type" : ["cnt:ContentAsText", "dctypes:Text"],"cnt:chars": "content","dc:format": "text/plain"},"http://www.w3.org/ns/oa#hasTarget" : "http://www.example.org/target3"} ],"@id" : "http://annotopiaserver.org/annotationset/92"}}'
+
+Where the data is, in this case, a simple example of annotation in Open Annotation format:
+
+     {
+        "@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json",
+        "@graph": [
+            {
+                "@id": "urn:temp:001",
+                "@type": "http://www.w3.org/ns/oa#Annotation",
+                "http://www.w3.org/ns/oa#hasBody": {
+                    "@type": [
+                        "cnt:ContentAsText",
+                        "dctypes:Text"
+                    ],
+                    "cnt:chars": "content",
+                    "dc:format": "text/plain"
+                },
+                "http://www.w3.org/ns/oa#hasTarget": "http://www.example.org/target3"
+            }
+        ],
+        "@id": "urn:temp:002"
+    }
+
+Note: the URNs or URIs of the Annotation and Annotation Graph are replaced with stable URis by the server.
 
 Saved
 
@@ -32,6 +56,27 @@ Saved
                 ... item ...     // Saved item with updated IDs
             ]
         }
+    }
+
+Where the item of the above example becomes:
+
+    {
+        "@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json",
+        "@graph": [
+        {
+            "http://www.w3.org/ns/oa#hasBody": {
+                "@type": [
+                    "cnt:ContentAsText",
+                    "dctypes:Text"
+                ],
+                "dc:format": "text/plain",
+                "cnt:chars": "content"
+            },
+            "@type": "http://www.w3.org/ns/oa#Annotation",
+            "@id": "http://localhost:8080/s/annotation/3460B378-8128-4185-9CED-08D874278149",
+            "http://www.w3.org/ns/oa#hasTarget": "http://www.example.org/target3"
+        }],
+        "@id": "http://localhost:8080/s/graph/8059B1A1-690B-4003-B0F3-1C1260BE0A47"
     }
 
 No content
