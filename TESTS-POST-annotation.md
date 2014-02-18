@@ -241,6 +241,66 @@ Result (success 200)
         -H "Content-Type: application/json" \
         -d '{"apiKey":"testkey", "validate":"ON", "flavor":"OA", "item":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json" , "@graph": [{"@id" : "urn:temp:001","@type" : "http://www.w3.org/ns/oa#Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST", "hasBody" : {"@type" : ["cnt:ContentAsText", "dctypes:Text"],"cnt:chars": "This is Paolo Ciccarese''s CV","dc:format": "text/plain"},"hasTarget" : "http://paolociccarese.info"}],"@id" : "urn:temp:003"}}'
 
+Result (success 200)
+ 
+    {
+    "status": "saved",
+    "result": {
+        "duration": "2603ms",
+        "item": [
+            {
+                "@context": {
+                    "previousVersion": {
+                        "@id": "http://purl.org/pav/previousVersion",
+                        "@type": "@id"
+                    }
+                },
+                "@graph": [
+                    {
+                        "@id": "_:b0",
+                        "@type": [
+                            "http://www.w3.org/2011/content#ContentAsText",
+                            "http://purl.org/dc/dcmitype/Text"
+                        ],
+                        "http://purl.org/dc/elements/1.1/format": "text/plain",
+                        "http://www.w3.org/2011/content#chars": "This is Paolo Ciccareses CV"
+                    },
+                    {
+                        "@id": "http://localhost:8080/s/annotation/FFA624E3-0D3E-4E83-8EDE-99CE094DD11E",
+                        "@type": "http://www.w3.org/ns/oa#Annotation",
+                        "http://purl.org/pav/createdAt": "2014-02-18T07:33:36EST",
+                        "http://purl.org/pav/lastUpdatedOn": "2014-02-18T07:33:36EST",
+                        "http://purl.org/pav/previousVersion": "urn:temp:001",
+                        "http://www.w3.org/ns/oa#annotatedAt": "2014-02-17T09:46:11EST",
+                        "http://www.w3.org/ns/oa#annotatedBy": {
+                            "@id": "http://orcid.org/0000-0002-5156-2703"
+                        },
+                        "http://www.w3.org/ns/oa#hasBody": {
+                            "@id": "_:b0"
+                        },
+                        "http://www.w3.org/ns/oa#hasTarget": {
+                            "@id": "http://paolociccarese.info"
+                        },
+                        "http://www.w3.org/ns/oa#motivatedBy": {
+                            "@id": "http://www.w3.org/ns/oa#commenting"
+                        },
+                        "http://www.w3.org/ns/oa#serializedAt": "2014-02-17T09:46:51EST",
+                        "http://www.w3.org/ns/oa#serializedBy": {
+                            "@id": "urn:application:domeo"
+                        }
+                    },
+                    {
+                        "@id": "http://orcid.org/0000-0002-5156-2703",
+                        "@type": "http://xmlns.com/foaf/0.1/Person",
+                        "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+                    }
+                ],
+                "@id": "http://localhost:8080/s/graph/168138B9-7C89-47CD-B112-D62D33B3F12A",
+                "http://purl.org/pav/previousVersion": "urn:temp:003"
+            }
+        ]
+    }}
+
 #### Highlight on a text fragment (graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
