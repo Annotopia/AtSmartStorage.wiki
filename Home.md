@@ -5,9 +5,8 @@
   * [GET /annotation/{id}](GET--annotation-{id})
   * [POST /annotation/](POST-annotation)
      * [TESTS POST /annotation/](TESTS-POST-annotation)
-
-
-
+  * [PUT /annotation/](PUT-annotation)
+     * [TESTS PUT /annotation/](TESTS-PUT-annotation)
 
 * [Annotation Set](Annotation-Sets-API)
   * [GET /annotationset/](GET--annotationset)
