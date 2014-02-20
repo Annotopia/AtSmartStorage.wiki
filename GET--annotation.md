@@ -84,38 +84,3 @@ Wrong pagination
          "duration":"31ms",
          "message":"The requested page 2 does not exist, the page index limit is 1"
     }
-    
-### Testing Examples
-**Notes**
-* The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
-* For the following curls commands to work it is also necessary to enable the api key '_testkey_'
-
-1) Returns a maximum of 10 Annotations
-
-    curl -i -X POST http://localhost:8080/storage/annotation \
-        --header "Content-Type: application/json" \
-        --data '{"apiKey":"testkey"}'
-
-2) Returns a maximum of 20 Annotations
-
-    curl -i -X POST http://localhost:8080/storage/annotation \
-        --header "Content-Type: application/json" \
-        --data '{"apiKey":"testkey","max":"20"}'
-
-3) Returns second page of Annotations  (10 items max per page)
-
-    curl -i -X POST http://localhost:8080/storage/annotation \
-        --header "Content-Type: application/json" \
-        --data '{"apiKey":"testkey","max":"10","offset":"2"}'
-
-4) Returns a maximum of 10 Annotations targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 or any of its fragments
-
-    curl -i -X POST http://localhost:8080/storage/annotation \
-        --header "Content-Type: application/json" \
-        --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4" }'
-
-5) Returns a maximum of 10 Annotations targeting the resource http://www.jbiomedsem.com/content/2/S2/S4 but NOT any of its fragments
-
-    curl -i -X POST http://localhost:8080/storage/annotation \
-        --header "Content-Type: application/json" \
-        --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4","tgtFgt":"false"}'
