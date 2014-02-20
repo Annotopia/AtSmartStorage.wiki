@@ -1,3 +1,7 @@
+**Notes**
+* The following curls are referring to localhost:8080 as the tests have been carried out in development/testing mode. To test against a deployed instance, localhost will need to be replaces with the right IP or server name.
+* For the following curls commands to work it is also necessary to enable the api key '_testkey_'
+
 Returns a maximum of 10 Annotations
 
     curl -i -X POST http://localhost:8080/storage/annotation \
