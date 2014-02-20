@@ -2,6 +2,7 @@
 
 * [Annotation](Annotation-API)
   * [GET /annotation/](GET--annotation)
+     * [TESTS GET /annotation/](TESTS-GET-annotation)
   * [GET /annotation/{id}](GET--annotation-{id})
   * [POST /annotation/](POST-annotation)
      * [TESTS POST /annotation/](TESTS-POST-annotation)
