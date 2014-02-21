@@ -18,6 +18,8 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 ### Results format
 
+* [TESTS GET /annotation/](TESTS-GET-annotation)
+
 #### Success (200)
    
 Example
@@ -70,14 +72,20 @@ No Results
 
 #### Rejected (401)
 
-Missing API key
+##### Missing API key
+
+Request
+
+    curl -i -X GET http://localhost:8080/s/annotation
+
+Response
 
     {
          "status":"rejected",
          "message":"Api Key missing or invalid"
     }
 
-Wrong pagination
+##### Wrong pagination
 
     {
          "status":"rejected",
