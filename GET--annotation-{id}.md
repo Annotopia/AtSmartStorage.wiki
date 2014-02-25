@@ -36,7 +36,7 @@ Without context:
         "@id" : "http://annotopiaserver.org/annotationgraph/85"
     }
 
-With context (if incCtx is set to true):
+With context (incCtx set to true):
 
     {
         "@graph" : [ {
