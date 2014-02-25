@@ -20,6 +20,8 @@ Example of request (see more examples [in the test section](TESTS-GET-annotation
 
 #### Success (200)
 
+Without context:
+
     {
         "@graph" : [ {
             "@id" : "http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9",
@@ -32,6 +34,22 @@ Example of request (see more examples [in the test section](TESTS-GET-annotation
             }
         } ],
         "@id" : "http://annotopiaserver.org/annotationgraph/85"
+    }
+
+With context (if incCtx is set to true):
+
+    {
+        "@graph" : [ {
+            "@id" : "http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9",
+            "@type" : "http://www.w3.org/ns/oa#Annotation",
+            "hasBody" : "http://www.example.org/body1"
+            "hasTarget" : "http://www.example.org/target1"
+        } ],
+        "@id" : "http://annotopiaserver.org/annotationgraph/85",
+        "@context" : {
+            "oa" : "http://www.w3.org/ns/oa#",
+            ....
+        }
     }
 
 #### Not found (404)
