@@ -1,3 +1,6 @@
+[<< Back to Annotation](Annotation-API) <br/>
+[<< Back to POST /annotation/](POST-annotation)
+
 #### Comment on a full resource (no graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
