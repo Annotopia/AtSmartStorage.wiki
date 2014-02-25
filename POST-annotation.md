@@ -12,11 +12,9 @@ flavor | If specified, this will influence the validation process. | OA | no
 
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
-### Results format
+### Example of Usage
 
-#### Success (200)
-
-Example
+Example of request (see more examples [in test section](TESTS-POST-annotation))
 
     curl -i http://localhost:8080/s/annotation \
         -X POST \
@@ -46,6 +44,8 @@ Where the data is, in this case, a simple example of annotation in Open Annotati
     }
 
 Note: the URNs or URIs of the Annotation and Annotation Graph are replaced with stable URis by the server.
+
+#### Success (200)
 
 Saved
 
