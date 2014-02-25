@@ -10,15 +10,19 @@ flavor | If specified, this will influence the returned format. | OA | no
 
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
-### Results format
+### Example of Usage
 
-**Note**: the result below is displaying a very minimum amount of Annotation info for brevity.
+Example of request (see more examples [in the test section](TESTS-GET-annotation-id)
+
+    curl -i -X GET http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9 \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey"}' \
 
 #### Success (200)
 
     {
         "@graph" : [ {
-            "@id" : "http://www.example.org/ann1",
+            "@id" : "http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9",
             "@type" : "http://www.w3.org/ns/oa#Annotation",
             "http://www.w3.org/ns/oa#hasBody" : {
                 "@id" : "http://www.example.org/body1"
