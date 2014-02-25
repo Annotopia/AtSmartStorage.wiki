@@ -12,7 +12,7 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 ### Example of Usage
 
-Example of request (see more examples [in the test section](TESTS-GET-annotation-id)
+Example of request (see more examples [in the test section](TESTS-GET-annotation-id))
 
     curl -i -X GET http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9 \
         --header "Content-Type: application/json" \
