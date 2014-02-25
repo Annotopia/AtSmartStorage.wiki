@@ -17,17 +17,15 @@ flavor | If specified, this will influence the returned format. | OA | no
 
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
-### Results format
-
-* [TESTS GET /annotation/](TESTS-GET-annotation)
-
-#### Success (200)
+### Example of Usage
    
-Example
+Example of request (see more examples [in the tests section](GET--annotation))
 
-    curl -i -X GET http://localhost:8080/s/annotation/001 \
+    curl -i -X GET http://localhost:8080/s/annotation/ \
          --header "Content-Type: application/json" \
          --data '{"apiKey":"testkey"}' \
+
+#### Success (200)
 
 With Results
 
