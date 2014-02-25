@@ -36,7 +36,13 @@ Without context:
         "@id" : "http://annotopiaserver.org/annotationgraph/85"
     }
 
-With context (incCtx set to true):
+With context:
+
+    curl -i -X GET http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB71D9 \
+    --header "Content-Type: application/json" \
+    --data '{"apiKey":"testkey","incCtx":"true"}' \
+
+Context is included and the properties are shaped accordingly:
 
     {
         "@graph" : [ {
