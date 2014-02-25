@@ -22,3 +22,11 @@ Get the annotation identified by the given URI
         ],
         "@id": "http://localhost:8080/s/annotationgraph/001"
     }
+
+#### Not Found (404)
+
+    {
+        "message": "Annotation http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB79 has not been found",
+        "duration": "36ms",
+        "status": "notfound"
+    }
