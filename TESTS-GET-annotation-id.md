@@ -25,6 +25,8 @@ Get the annotation identified by the given URI
 
 #### Not Found (404)
 
+If an Annotation with the requested URI is not available:
+
     {
         "message": "Annotation http://localhost:8080/s/annotation/8620C5CB-D928-4649-AE1F-BD1B54BB79 has not been found",
         "duration": "36ms",
