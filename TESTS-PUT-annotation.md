@@ -1,3 +1,6 @@
+[<< Back to Annotation](Annotation-API) <br/>
+[<< Back to TESTS PUT /annotation/](TESTS-PUT-annotation)
+
 #### Comment on a full resource (no graph)
 
      curl -i -X PUT http://localhost:8080/s/annotation \
