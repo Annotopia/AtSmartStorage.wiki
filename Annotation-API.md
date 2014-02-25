@@ -16,7 +16,8 @@ tgtExt | If true the results will include annotations of the same content but di
 tgtIds | If specified, this will limit the results to the Annotations that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
 flavor | If specified, this will influence the returned format. | OA | no
 
-More: [GET /annotation/](GET--annotation)
+More: [GET /annotation/](GET--annotation)<br/>
+Tests: [TESTS GET /annotation/](TESTS-GET-annotation)
 
 ## GET /annotation/{id}
 Returns the requested Annotations.
@@ -26,7 +27,21 @@ Parameter | Description | Default | Impl
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 flavor | If specified, this will influence the returned format. | OA | no
 
-More: [GET /annotation/{id}](GET--annotation-{id})
+More: [GET /annotation/{id}](GET--annotation-{id}) <br/>
+Tests: [TESTS GET /annotation/{id}](TESTS-GET-annotation-id)
+
+## POST /annotation/
+Creates a new Annotation.
+
+Parameter | Description | Default | Impl
+----|------|----|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+**item** |  **The Annotation content**  | **REQUIRED** | **YES**
+validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
+flavor | If specified, this will influence the validation process. | OA | no
+
+More: [POST /annotation/](POST-annotation) <br/>
+Tests: [TESTS POST /annotation/](TESTS-POST-annotation)
 
 ## PUT /annotation/{id}
 Updates an existing Annotations.
@@ -39,18 +54,7 @@ validate | If 'ON' the software will go through the appropriate validation algor
 flavor | If specified, this will influence the validation process. | OA | no
 
 More: [PUT /annotation/](PUT-annotation)
-
-## POST /annotation/
-Creates a new Annotation.
-
-Parameter | Description | Default | Impl
-----|------|----|----
-**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
-**item** |  **The Annotation content**  | **REQUIRED** | **YES**
-validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
-flavor | If specified, this will influence the validation process. | OA | no
-
-More: [POST /annotation/](POST-annotation)
+Tests: [TESTS PUT /annotation/](TESTS-PUT-annotation)
 
 **References** <br/>
 [1] Sanderson R, Ciccarese P, Van de Sompel H. [Open Annotation Data Model Community Draft, 08 February 2013](http://www.openannotation.org/spec/core/)
