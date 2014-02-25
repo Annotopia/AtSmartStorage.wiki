@@ -1,5 +1,5 @@
 [<< Back to Annotation](Annotation-API) <br/>
-[<< Back to TESTS PUT /annotation/](TESTS-PUT-annotation)
+[<< Back PUT /annotation/](PUT-annotation)
 
 #### Comment on a full resource (no graph)
 
