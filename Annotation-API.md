@@ -12,6 +12,7 @@ max |  The number of records to display per page  | 10 | yes
 offset | The page to be returned  | 0 | yes
 tgtUrl | If specified, this will limit the results to the Annotations that are targeting the specified URL | none | yes
 tgtFgt | If true, this will include in the results the Annotations that are targeting a fragment of the specified URL | true | yes
+incCtx | If true, this will include in the results the JSON-LD context and will format the content accordingly | false | no
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false | no
 tgtIds | If specified, this will limit the results to the Annotations that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
 flavor | If specified, this will influence the returned format. | OA | no
@@ -25,6 +26,7 @@ Returns the requested Annotations.
 Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+incCtx | If true, this will include in the results the JSON-LD context and will format the content accordingly | false | no
 flavor | If specified, this will influence the returned format. | OA | no
 
 More: [GET /annotation/{id}](GET--annotation-{id}) <br/>
