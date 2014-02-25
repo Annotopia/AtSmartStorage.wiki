@@ -53,7 +53,7 @@ Parameter | Description | Default | Impl
 validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
 flavor | If specified, this will influence the validation process. | OA | no
 
-More: [PUT /annotation/](PUT-annotation)
+More: [PUT /annotation/](PUT-annotation) <br/>
 Tests: [TESTS PUT /annotation/](TESTS-PUT-annotation)
 
 **References** <br/>
