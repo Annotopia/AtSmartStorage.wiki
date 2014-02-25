@@ -4,7 +4,9 @@ Returns the requested Annotation.
 Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+incCtx | If true, this will include in the results the JSON-LD context and will format the content accordingly | false | no
 flavor | If specified, this will influence the returned format. | OA | no
+
 
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
