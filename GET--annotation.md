@@ -86,6 +86,8 @@ Response
 
 ##### Wrong pagination
 
+Response
+
     {
          "status":"rejected",
          "duration":"31ms",
