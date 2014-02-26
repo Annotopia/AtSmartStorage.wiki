@@ -13,7 +13,7 @@ offset | The page to be returned  | 0 | yes
 tgtUrl | If specified, this will limit the results to the Annotations that are targeting the specified URL | none | yes
 tgtFgt | If true, this will include in the results the Annotations that are targeting a fragment of the specified URL | true | yes
 incCtx | If true, this will include in the results the JSON-LD context and will format the content accordingly | false | yes
-incGph | If true, this will include the metadata (provenance and more) of the graph that is wrapping the returned Annotation | true | yes
+incGph | If true, this will include the metadata (provenance and more) of the graph that is wrapping the  Annotation | true | yes
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false | no
 tgtIds | If specified, this will limit the results to the Annotations that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
 flavor | If specified, this will influence the returned format. | OA | no
