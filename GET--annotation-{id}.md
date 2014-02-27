@@ -7,7 +7,7 @@ Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 outCmd | This determines the kind of JSON-LD post processing. Possible values are 'none', 'context', 'frame'. The framing algorithm is currently not supporting Named Graphs* and therefore 'frame' is currently incompatible with 'incGph' set to 'true' | none | yes
-incGph | If true, this will include the metadata (provenance and more) of the graph that is wrapping the  Annotation | true | yes
+incGph | If true, this will include the metadata (provenance and more) of the graph that is wrapping the  Annotation | true | no
 flavor | If specified, this will influence the returned format. | OA | no
 
 * JSON-LD Framing http://json-ld.org/spec/latest/json-ld-framing/#framing
