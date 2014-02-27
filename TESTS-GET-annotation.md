@@ -53,7 +53,7 @@
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey","outCmd":"frame"}'
 
-8) Returns (a maximum of 10) Annotations including the Graph details
+8) Returns (a maximum of 10) Annotations including the Graph details. _Note that framing cannot be used with Named Graphs representation_. 
 
     curl -i -X GET http://localhost:8080/s/annotation \
         --header "Content-Type: application/json" \
