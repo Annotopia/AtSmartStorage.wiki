@@ -12,12 +12,13 @@ max |  The number of records to display per page  | 10 | yes
 offset | The page to be returned  | 0 | yes
 tgtUrl | If specified, this will limit the results to the Annotations that are targeting the specified URL | none | yes
 tgtFgt | If true, this will include in the results the Annotations that are targeting a fragment of the specified URL | true | yes
-incCtx | If true, this will include in the results the JSON-LD context and will format the content accordingly | false | yes
+outCmd | This determines the kind of JSON-LD post processing. Possible values are 'none', 'context', 'frame'. The framing algorithm is currently not supporting Named Graphs* and therefore 'frame' is currently incompatible with 'incGph' set to 'true' | none | yes
 incGph | If true, this will include the metadata (provenance and more) of the graph that is wrapping the  Annotation | true | yes
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false | no
 tgtIds | If specified, this will limit the results to the Annotations that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
 flavor | If specified, this will influence the returned format. | OA | no
 
+* JSON-LD Framing http://json-ld.org/spec/latest/json-ld-framing/#framing
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
 ### Example of Usage
