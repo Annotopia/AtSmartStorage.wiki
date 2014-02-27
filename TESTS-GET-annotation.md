@@ -34,3 +34,27 @@
     curl -i -X GET http://localhost:8080/s/annotation \
         --header "Content-Type: application/json" \
         --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4","tgtFgt":"false"}'
+
+5) Returns a maximum of 10 Annotations targeting the resource [http://www.jbiomedsem.com/content/2/S2/S4](http://www.jbiomedsem.com/content/2/S2/S4) but NOT any of its fragments
+
+    curl -i -X GET http://localhost:8080/s/annotation \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey","tgtUrl":"http://www.jbiomedsem.com/content/2/S2/S4","tgtFgt":"false"}'
+
+6) Returns (a maximum of 10) Annotations along with their context
+
+    curl -i -X GET http://localhost:8080/s/annotation \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey","outCmd":"context"}'
+
+7) Returns (a maximum of 10) Annotations framed
+
+    curl -i -X GET http://localhost:8080/s/annotation \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey","outCmd":"frame"}'
+
+8) Returns (a maximum of 10) Annotations including the Graph details
+
+    curl -i -X GET http://localhost:8080/s/annotation \
+        --header "Content-Type: application/json" \
+        --data '{"apiKey":"testkey","incGph":"true"}'
