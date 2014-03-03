@@ -2,7 +2,7 @@
 
 ### /annotation/
 
-Manages Open Annotation format content.
+Manages annotation content in Open Annotation format.
 
 * [API Summary](Annotation-API)
 
