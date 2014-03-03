@@ -10,6 +10,7 @@ GET /annotation/{id} |  [Docs GET /annotation/{id}](GET--annotation-{id}) | [Tes
 POST /annotation/ |  [Docs POST /annotation/](POST-annotation) | [Tests POST /annotation/](TESTS-POST-annotation)
 PUT /annotation/ |  [Docs PUT /annotation/](PUT-annotation) | [Tests PUT /annotation/](TESTS-PUT-annotation)
 
+### /annotationset/
 
 * [Annotation Set](Annotation-Sets-API)
   * [GET /annotationset/](GET--annotationset)
