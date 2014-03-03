@@ -1,6 +1,9 @@
 ## APIs
 
 ### /annotation/
+
+Manages Open Annotation format content.
+
 * [API Summary](Annotation-API)
 
 Method | Docs | Tests 
