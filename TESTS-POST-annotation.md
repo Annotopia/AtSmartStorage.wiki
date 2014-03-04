@@ -1,7 +1,7 @@
 [<< Back to Annotation](Annotation-API) <br/>
 [<< Back to POST /annotation/](POST-annotation)
 
-#### Comment on a full resource (no graph)
+#### 1. Comment on a full resource (no graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
         -H "Content-Type: application/json" \
@@ -67,7 +67,7 @@ Result (Success 200)
 
     Graph URI      --> http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708545
 
-#### Comment on a text fragment (no graph)
+#### 2. Comment on a text fragment (no graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
         -H "Content-Type: application/json" \
@@ -164,7 +164,7 @@ Result (success 200)
 
     Graph URI      --> http://localhost:8080/s/graph/B9678873-DC53-4D1E-B7C8-886694618ED0
 
-#### Highlight on a text fragment (no graph)
+#### 3. Highlight on a text fragment (no graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
     -H "Content-Type: application/json" \
@@ -238,7 +238,7 @@ Result (success 200)
 
     Graph URI      --> http://localhost:8080/s/graph/EF118768-9662-4001-BBF9-0757D0708555
 
-#### Comment on a full resource (graph)
+#### 4. Comment on a full resource (graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
         -H "Content-Type: application/json" \
@@ -304,8 +304,14 @@ Result (success 200)
         ]
     }}
 
-#### Highlight on a text fragment (graph)
+#### 5. Highlight on a text fragment (graph)
 
     curl -i -X POST http://localhost:8080/s/annotation \
     -H "Content-Type: application/json" \
     -d '{"apiKey": "testkey","item": {"@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@graph": [{"@id": "urn:temp:7","@type": "oa:Annotation","motivatedBy": "oa:highlighting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST","hasTarget": {"@id": "urn:temp:8","@type": "oa:SpecificResource","hasSelector": {"@type": "oa:TextQuoteSelector","exact": "senior scientist and software engineer", "prefix": "I am a","suffix": ", working in the bio-medical informatics field since the year 2000"},"hasSource": {"@id": "http://paolociccarese.info","@type": "dctypes:Text"}}}],"@id" : "urn:temp:003"}}'
+
+#### 6. Annotation of full resource with two bodies expressed as graphs
+
+    curl -i -X POST http://localhost:8080/s/annotation \
+    --header "Content-Type: application/json" \
+    --data '{"apiKey":"testkey", "item":{"@context": "https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@graph": [{"@id": "urn:temp:1","@type": "rdf:Graph","@graph": {"@id": "http://www.example.org/artifact1","label": "yolo body 1"}},{"@id": "urn:temp:2","@type": "rdf:Graph","@graph": {"@id": "http://www.example.org/artifact2","label": "yolo body 2"}},{"@id": "urn:temp:3","@type": "rdf:Graph","@graph": {"@id": "urn:temp:7","@type": "oa:Annotation","hasBody": ["urn:temp:1","urn:temp:2"],"hasTarget": "http://paolociccarese.info"}}]}}'
