@@ -15,7 +15,13 @@ PUT /annotation/ |  [Docs PUT /annotation/](PUT-annotation) | [Tests PUT /annota
 
 ### /oa/validate/
 
+
 Provides validation for Open Annotation content.
+
+Parameter | Description | Default | Impl
+----|------|----|----
+**apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
+**item** |  **The Annotation content**  | **REQUIRED** | **YES**
 
      curl -i -X POST http://localhost:8080/oa/validate \
      -H "Content-Type: application/json" \
