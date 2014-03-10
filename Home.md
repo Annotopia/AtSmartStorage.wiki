@@ -30,8 +30,6 @@ Parameter | Description | Default | Impl
 ### /annotationset/
 
 * [Annotation Set](Annotation-Sets-API)
-  * [GET /annotationset/](GET--annotationset)
-  * [GET /annotationset/{id}](GET--annotationset-{id})
   * [POST /annotationset/](POST-annotationset)
 
 * [Document](Document-API)
