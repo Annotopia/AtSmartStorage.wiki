@@ -30,6 +30,10 @@ Parameter | Description | Default | Impl
 ### /annotationset/
 
 * [Annotation Set](Annotation-Sets-API)
-  * [POST /annotationset/](POST-annotationset)
+
+Method | Docs | Tests 
+------|-------|-------------
+GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests GET /annotationset/](TESTS-GET-annotationset) 
+POST /annotationset/ | [POST /annotationset/](POST-annotationset) | 
 
 * [Document](Document-API)
