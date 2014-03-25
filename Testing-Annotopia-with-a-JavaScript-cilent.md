@@ -1,4 +1,4 @@
-This is using jQuery AJAX features to connect to the Annotopia server.
+This is using jQuery AJAX features to connect to the Annotopia server. Annotopia must enable CORS for these tests to work.
 
 	<html>
 		<head>
