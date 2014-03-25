@@ -37,3 +37,7 @@ GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests G
 POST /annotationset/ | [POST /annotationset/](POST-annotationset) | 
 
 * [Document](Document-API)
+
+## Test Annotopia with a JavaScript client
+
+A few jQuery/Ajax [examples](Testing-Annotopia-with-a-JavaScript-cilent).
