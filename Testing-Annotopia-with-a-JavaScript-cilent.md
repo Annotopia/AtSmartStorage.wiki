@@ -21,12 +21,7 @@ This is using jQuery AJAX features to connect to the Annotopia server.
 							url: "http://localhost:8080/s/annotation",
 							type: "GET",
 							dataType: "json",
-							data: dataToSend /*,
-							beforeSend: function(x) {
-								if(x && x.overrideMimeType) {
-									x.overrideMimeType("application/json; charset=UTF-8");
-								}
-							}*/
+							data: dataToSend 
 						}).done(function(data) {
 							alert("done");
 							console.log(data);
@@ -41,12 +36,7 @@ This is using jQuery AJAX features to connect to the Annotopia server.
 							url: "http://localhost:8080/s/annotationset",
 							type: "GET",
 							dataType: "json",
-							data: dataToSend /*,
-							beforeSend: function(x) {
-								if(x && x.overrideMimeType) {
-									x.overrideMimeType("application/json; charset=UTF-8");
-								}
-							}*/
+							data: dataToSend
 						}).done(function(data) {
 							alert("done");
 							console.log(data);
