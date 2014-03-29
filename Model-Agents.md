@@ -19,6 +19,7 @@ Additional fields are allowed as well, they will be stored in the Annotopia serv
          "@type": "foaf:Person",
          "foaf:name":"John Doe"
          "foaf:homepage":"...."
+         ...
     }
 
 ### Anonymized People
