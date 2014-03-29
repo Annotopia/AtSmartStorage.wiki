@@ -32,5 +32,3 @@ Parameter | Description | Default | Impl
      curl -i -X POST http://localhost:8080/oa/validate \
      -H "Content-Type: application/json" \
      -d '{"apiKey":"testkey",item:{....}}'
-
-* [Document](Document-API)
