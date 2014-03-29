@@ -1,1 +1,1 @@
-* [Agents](Model:-Agents)
+* [Agents](Model-Agents)
