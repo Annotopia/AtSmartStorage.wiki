@@ -12,7 +12,13 @@ For an agent of type Person here are the required fields:
 
 Where the @id needs to be a URI or URN. If anonymity is not a requirement, the usage of global URIs such as [ORCID](http://orcid.org/) is strongly encouraged.
 
-Additional fields are allowed as well, they will be stored in the Annotopia server as RDF and exposed as maps in the Annotopia views.
+Additional fields are allowed as well, they will be stored in the Annotopia server as RDF and exposed as maps in the Annotopia views. Here is a more complete and valid example:
+
+    {
+         "@id":"...",
+         "@type": "foaf:Person",
+         "foaf:name":"John Doe"
+    }
 
 ### Anonymized People
 
