@@ -1,1 +1,1 @@
-* [Agents](/Model:-Agents)
+* [Agents](/wiki/Model:-Agents)
