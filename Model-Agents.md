@@ -44,3 +44,8 @@ For an agent of type Software here are the required fields:
     }
 
 Where the @id needs to be a URI or URN. Additional fields are allowed as well, they will be stored in the Annotopia server as RDF and exposed as maps in the Annotopia views.
+
+### Anonymized Software
+
+As the Annotopia is part of a distributed architecture, it might be interest of a connected system to keep the annotation data anonymized. The data related to the Software can be anonymized the same way that People are.
+
