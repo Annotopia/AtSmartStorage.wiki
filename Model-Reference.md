@@ -1,5 +1,5 @@
 * [Agents](Model-Agents)
-* [Annotation](http://www.openannotation.org/spec/core/)
+* [Annotation (with Open Annotation)](http://www.openannotation.org/spec/core/)
 
 ### Supported Extensions
 
