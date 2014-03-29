@@ -11,8 +11,16 @@ GET /annotation/{id} |  [Docs GET /annotation/{id}](GET--annotation-{id}) | [Tes
 POST /annotation/ |  [Docs POST /annotation/](POST-annotation) | [Tests POST /annotation/](TESTS-POST-annotation)
 PUT /annotation/ |  [Docs PUT /annotation/](PUT-annotation) | [Tests PUT /annotation/](TESTS-PUT-annotation)
 
-### /oa/validate/
+### /annotationset/
 
+* [Annotation Set](Annotation-Sets-API)
+
+Method | Docs | Tests 
+------|-------|-------------
+GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests GET /annotationset/](TESTS-GET-annotationset) 
+POST /annotationset/ | [POST /annotationset/](POST-annotationset) | 
+
+### /oa/validate/
 
 Provides validation for Open Annotation content.
 
@@ -24,14 +32,5 @@ Parameter | Description | Default | Impl
      curl -i -X POST http://localhost:8080/oa/validate \
      -H "Content-Type: application/json" \
      -d '{"apiKey":"testkey",item:{....}}'
-
-### /annotationset/
-
-* [Annotation Set](Annotation-Sets-API)
-
-Method | Docs | Tests 
-------|-------|-------------
-GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests GET /annotationset/](TESTS-GET-annotationset) 
-POST /annotationset/ | [POST /annotationset/](POST-annotationset) | 
 
 * [Document](Document-API)
