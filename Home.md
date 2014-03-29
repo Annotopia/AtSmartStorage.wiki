@@ -1,4 +1,4 @@
-* [List of APIs](List-of-APIs)
+* [Annotopia APIs](List-of-APIs)
 * [Model Reference](Model-Reference)
 
 ## Test Annotopia with a JavaScript client
