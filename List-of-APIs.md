@@ -2,7 +2,7 @@
 
 Manages annotation content in Open Annotation format.
 
-* [API Summary](Annotation-API)
+* [Annotation API](Annotation-API)
 
 Method | Docs | Tests 
 ------|-------|-------------
@@ -13,7 +13,7 @@ PUT /annotation/ |  [Docs PUT /annotation/](PUT-annotation) | [Tests PUT /annota
 
 ### /annotationset/
 
-* [Annotation Set](Annotation-Sets-API)
+* [Annotation Set API](Annotation-Sets-API)
 
 Method | Docs | Tests 
 ------|-------|-------------
