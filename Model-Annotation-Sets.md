@@ -4,7 +4,7 @@
 
 ## Basics
 
-Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/) and [Domeo](http://www.annotationframework.org/) since 2009. Annotopia supports Annotation Set(s) defined as follows:
+_Annotation Set_(s) have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/) and [Domeo](http://www.annotationframework.org/) since 2009. Annotopia supports _Annotation Set_(s) defined as follows:
 
     {
         "@id": "urn:temp:1",
@@ -17,7 +17,7 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 
 **Required Properties description**
 
-Annotation Sets MUST implement the following fields:
+_Annotation Set_(s) MUST implement the following fields:
 
 | JSON  | Term context          | Full term with namespace                          | Required | Range    |
 |-------|-----------------------|---------------------------------------------------|----------|----------|
@@ -28,7 +28,7 @@ Annotation Sets MUST implement the following fields:
 
 **Optional Properties**
 
-Annotation Sets CAN implement the fields here below. If present, they will be considered by Annotopia for indexing and for presentation purposes.  
+_Annotation Set_(s) CAN implement the fields here below. If present, they will be considered by Annotopia for indexing and for presentation purposes.  
 
 | JSON  | Term context          | Full term with namespace                          | Required | Range    |
 |-------|-----------------------|---------------------------------------------------|----------|----------|
@@ -44,7 +44,7 @@ Annotopia can accommodate custom properties. In fact, all the content is stored 
 
 ## Provenance, Authoring and Versioning
 
-Annotation Set provenance is normally defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/). You can use other provenance vocabularies if you wish but, in that case, Annotopia will need to be instructed accordingly through the extension points.
+_Annotation Set_ provenance is normally defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/). You can use other provenance vocabularies if you wish but, in that case, Annotopia will need to be instructed accordingly through the extension points.
 
 ### Annotation Set Provenance
 
@@ -55,6 +55,8 @@ Annotation Set provenance is normally defined through [PAV (Provenance, Authorin
 | createdWith | pav:createdWith | http://purl.org/pav/createdWith    | No       | [Software](Model-Agents)  |
 | lastSavedOn | pav:lastSavedOn | http://purl.org/pav/lastSavedOn    | No       | [DateTime](Model-Time) |
 | lastSavedBy | pav:lastSavedBy | http://purl.org/pav/lastSavedBy    | No       | [Agent](Model-Agents)  |
+
+Note. If the provenance data for the _Annotation Set_ are not available, it is possible to refer directly to the provenance of the annotation items. However, in certain contexts, use cases require to keep a richer and more detailed provenance record for the _Annotation Set_ itself.
 
 #### Created At / Created By
 
