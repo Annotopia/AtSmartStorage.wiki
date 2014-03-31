@@ -22,7 +22,7 @@ Annotation Sets MUST implement the following fields:
 | JSON  | Term context          | Full term with namespace                          | Required | Range    |
 |-------|-----------------------|---------------------------------------------------|----------|----------|
 | @id   | ID                    |                                                   | Yes      | URI      |
-| @type | rdf:type              | http://www.w3.org/1999/02/22-rdf-syntax-ns#type   | Yes      | 
+| @type | rdf:type              | http://www.w3.org/1999/02/22-rdf-syntax-ns#type   | Yes      | at:AnnotationSet |
 | label | rdfs:label            | http://www.w3.org/2000/01/rdf-schema#label        | Yes      | Text     |
 | annotations | at:annotations  |                                                   | Yes      | Text     |
 
