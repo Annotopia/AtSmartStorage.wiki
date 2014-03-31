@@ -1,3 +1,5 @@
+[< Reference Model](Model-Reference)
+
 Annotopia manages Agents on the lines of what the Open Annotation Model specifies in the [Agents section](http://www.openannotation.org/spec/core/core.html#ProvAgents).
 
 ## Person
