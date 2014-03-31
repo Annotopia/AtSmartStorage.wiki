@@ -9,7 +9,8 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
         "@type": "at:AnnotationSet",
         "label": "Annotation Set title",                   // Required
         "description": "The annotation set description.",  // Optional
-        ....
+        .... Provenance and Versioning ...
+        "annotations": [...]
     }
 
 ### Annotation Set Provenance
