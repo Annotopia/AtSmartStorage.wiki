@@ -47,13 +47,13 @@ Annotopia can accommodate custom properties. In fact, all the content is stored 
 Annotation Set provenance is defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/).
 
 
-| JSON  | Term context          | Full term with namespace                          | Required |
-|-------|-----------------------|---------------------------------------------------|----------|
-| createdAt | pav:createdAt     | http://purl.org/pav/createdAt                     | No       |
-| createdBy | pav:createdBy     | http://purl.org/pav/createdBy                     | No       |
-| createdWith | pav:createdWith | http://purl.org/pav/createdWith                   | No       |
-| lastSavedOn | pav:lastSavedOn | http://purl.org/pav/lastSavedOn                   | No       |
-| lastSavedBy | pav:lastSavedBy | http://purl.org/pav/lastSavedBy                   | No       |
+| JSON  | Term context          | Full term with namespace           | Required | Range    |
+|-------|-----------------------|------------------------------------|----------|----------|
+| createdAt | pav:createdAt     | http://purl.org/pav/createdAt      | No       | [DateTime](Model-Time) |
+| createdBy | pav:createdBy     | http://purl.org/pav/createdBy      | No       | [Agent](Model-Agents)  |
+| createdWith | pav:createdWith | http://purl.org/pav/createdWith    | No       | [Software](Model-Agents)  |
+| lastSavedOn | pav:lastSavedOn | http://purl.org/pav/lastSavedOn    | No       | [DateTime](Model-Time) |
+| lastSavedBy | pav:lastSavedBy | http://purl.org/pav/lastSavedBy    | No       | [Agent](Model-Agents)  |
 
 ### Annotation Set Provenance
 
