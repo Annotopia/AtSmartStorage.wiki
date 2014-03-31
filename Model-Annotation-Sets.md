@@ -13,7 +13,7 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
         "annotations": [...]
     }
 
-**Properties description**
+**Required Properties description**
 
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
@@ -21,6 +21,13 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 | @type | rdf:type              | http://www.w3.org/1999/02/22-rdf-syntax-ns#type   | Yes      |
 | label | rdfs:label            | http://www.w3.org/2000/01/rdf-schema#label        | Yes      |
 | annotations | at:annotations  |                                                   | Yes      |
+
+**Optional Properties**
+
+Annotopia can accommodate custom properties. 
+
+| JSON  | Term context          | Full term with namespace                          | Required |
+|-------|-----------------------|---------------------------------------------------|----------|
 | title | dc:title              | http://purl.org/dc/terms/title                    | No       |
 | description | dc:description  | http://purl.org/dc/terms/description              | No       |
 
