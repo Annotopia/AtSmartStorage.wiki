@@ -35,7 +35,7 @@ Annotation Sets CAN implement the fields here below. If present, they will be co
 
 **Custom Properties**
 
-Annotopia can accommodate custom properties. In fact, all the content is stored in standard RDF format. So you can add your application specific fields as desired. 
+Annotopia can accommodate custom properties. In fact, all the content is stored in standard RDF format. So you can add your application specific fields as desired. Extensions mechanisms will be provide to instruct Annotopia in regards to indexing and presentation layer.
 
 ## Provenance, Authoring and Versioning
 
