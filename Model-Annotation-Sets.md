@@ -44,7 +44,7 @@ Annotopia can accommodate custom properties. In fact, all the content is stored 
 
 ## Provenance, Authoring and Versioning
 
-Annotation Set provenance is defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/).
+Annotation Set provenance is normally defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/). You can use other provenance vocabularies if you wish but, in that case, Annotopia will need to be instructed accordingly through the extension points.
 
 ### Annotation Set Provenance
 
