@@ -26,7 +26,7 @@ Annotation Sets MUST implement the following fields:
 
 **Optional Properties**
 
-The following fields are optional. If present they are used for indexing and for user interfaces. So Annotation Sets CAN implement the following fields 
+Annotation Sets CAN implement the fields here below. If present, they will be considered by Annotopia for indexing and for presentation purposes.  
 
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
