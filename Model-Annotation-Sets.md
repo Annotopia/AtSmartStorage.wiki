@@ -36,7 +36,7 @@ Annotation Sets CAN implement the fields here below. If present, they will be co
 | description | dc:description  | http://purl.org/dc/terms/description              | No       |
 
 Notes:
-* dc:title is preferred to rdfs:label for presentation and indexing purposes.
+* If present, dc:title is preferred to rdfs:label for presentation and indexing purposes.
 
 **Custom Properties**
 
