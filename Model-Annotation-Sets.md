@@ -9,7 +9,7 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
     {
         "@id": "urn:temp:1",
         "@type": "at:AnnotationSet",
-        "label": "Annotation Set title",                   // Required
+        "label": "Annotation Set label",                   // Required
         "description": "The annotation set description.",  // Optional
         .... Provenance and Versioning ...
         "annotations": [...]
