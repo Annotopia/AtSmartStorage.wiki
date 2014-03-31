@@ -46,6 +46,7 @@ Annotopia can accommodate custom properties. In fact, all the content is stored 
 
 Annotation Set provenance is defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/).
 
+### Annotation Set Provenance
 
 | JSON  | Term context          | Full term with namespace           | Required | Range    |
 |-------|-----------------------|------------------------------------|----------|----------|
@@ -54,8 +55,6 @@ Annotation Set provenance is defined through [PAV (Provenance, Authoring and Ver
 | createdWith | pav:createdWith | http://purl.org/pav/createdWith    | No       | [Software](Model-Agents)  |
 | lastSavedOn | pav:lastSavedOn | http://purl.org/pav/lastSavedOn    | No       | [DateTime](Model-Time) |
 | lastSavedBy | pav:lastSavedBy | http://purl.org/pav/lastSavedBy    | No       | [Agent](Model-Agents)  |
-
-### Annotation Set Provenance
 
 #### Created At / Created By
 
