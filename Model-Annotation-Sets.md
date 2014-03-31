@@ -26,9 +26,7 @@ Annotation Sets MUST implement the following fields:
 
 **Optional Properties**
 
-The following fields are optional. If present they are used for indexing and for user interfaces. 
-
-Example of custom fields that 
+The following fields are optional. If present they are used for indexing and for user interfaces. So Annotation Sets CAN implement the following fields 
 
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
