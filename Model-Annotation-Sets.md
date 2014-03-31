@@ -44,7 +44,7 @@ Annotation Set provenance is defined through [PAV (Provenance, Authoring and Ver
          "foaf:name":"Paolo Ciccarese"
     }
 
-### Annotation Set Provenance
+### Annotation Set Versioning
 
     "previousVersion" : "...",
     "version" : "..."
