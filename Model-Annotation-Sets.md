@@ -47,4 +47,4 @@ Annotation Set provenance is defined through [PAV (Provenance, Authoring and Ver
 ### Annotation Set Provenance
 
     "previousVersion" : "...",
-    "version" : "...",
+    "version" : "..."
