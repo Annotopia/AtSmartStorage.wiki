@@ -16,7 +16,7 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 
 Annotation Set provenance is defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/).
 
-### Created by/at
+### Created at/by
 
     "createdAt": "2014-02-17T09:46:11-5000",
     "createdBy":{
@@ -32,4 +32,13 @@ Annotation Set provenance is defined through [PAV (Provenance, Authoring and Ver
          "@type":"prov:SoftwareAgent",
          "foaf:name":"Domeo"
     }
-    
+
+
+### Last saved on/by  
+
+    "lastSavedOn": "2014-02-17T09:46:11-5000",
+    "lastSavedBy":{
+         "@id":"http://orcid.org/0000-0002-5156-2703",
+         "@type": "foaf:Person",
+         "foaf:name":"Paolo Ciccarese"
+    }
