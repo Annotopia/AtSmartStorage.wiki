@@ -15,6 +15,8 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 
 **Required Properties description**
 
+Annotation Sets MUST implement the following fields:
+
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
 | @id   | ID                    |                                                   | Yes      |
@@ -24,12 +26,18 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 
 **Optional Properties**
 
-Annotopia can accommodate custom properties. 
+The following fields are optional. If present they are used for indexing and for user interfaces. 
+
+Example of custom fields that 
 
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
 | title | dc:title              | http://purl.org/dc/terms/title                    | No       |
 | description | dc:description  | http://purl.org/dc/terms/description              | No       |
+
+**Custom Properties**
+
+Annotopia can accommodate custom properties. In fact, all the content is stored in standard RDF format. So you can add your application specific fields as desired. 
 
 ## Provenance, Authoring and Versioning
 
