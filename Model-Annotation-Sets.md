@@ -13,6 +13,8 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
         "annotations": [...]
     }
 
+**Properties description**
+
 | JSON  | Term context          | Full term with namespace                          | Required |
 |-------|-----------------------|---------------------------------------------------|----------|
 | @id   | ID                    |                                                   | Yes      |
