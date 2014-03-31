@@ -13,6 +13,14 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
         "annotations": [...]
     }
 
+| JSON  | Term                  | Required |
+|-------|-----------------------|----------|
+| @id   | ID                    | Yes      |
+| @type | rdf:type              | Yes      |
+| annotations | at:annotations  | Yes      |
+| label | rdfs:label            | No       |
+| description | dct:description | No       |
+
 ## Provenance, Authoring and Versioning
 
 Annotation Set provenance is defined through [PAV (Provenance, Authoring and Versioning) ontology](http://code.google.com/p/pav-ontology/).
