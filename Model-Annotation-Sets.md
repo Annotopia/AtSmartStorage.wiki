@@ -19,21 +19,21 @@ Annotation Sets have been used in [Annotation Ontology](http://www.ncbi.nlm.nih.
 
 Annotation Sets MUST implement the following fields:
 
-| JSON  | Term context          | Full term with namespace                          | Required |
-|-------|-----------------------|---------------------------------------------------|----------|
-| @id   | ID                    |                                                   | Yes      |
-| @type | rdf:type              | http://www.w3.org/1999/02/22-rdf-syntax-ns#type   | Yes      |
-| label | rdfs:label            | http://www.w3.org/2000/01/rdf-schema#label        | Yes      |
-| annotations | at:annotations  |                                                   | Yes      |
+| JSON  | Term context          | Full term with namespace                          | Required | Range    |
+|-------|-----------------------|---------------------------------------------------|----------|----------|
+| @id   | ID                    |                                                   | Yes      | URI      |
+| @type | rdf:type              | http://www.w3.org/1999/02/22-rdf-syntax-ns#type   | Yes      | 
+| label | rdfs:label            | http://www.w3.org/2000/01/rdf-schema#label        | Yes      | Text     |
+| annotations | at:annotations  |                                                   | Yes      | Text     |
 
 **Optional Properties**
 
 Annotation Sets CAN implement the fields here below. If present, they will be considered by Annotopia for indexing and for presentation purposes.  
 
-| JSON  | Term context          | Full term with namespace                          | Required |
-|-------|-----------------------|---------------------------------------------------|----------|
-| title | dc:title              | http://purl.org/dc/terms/title                    | No       |
-| description | dc:description  | http://purl.org/dc/terms/description              | No       |
+| JSON  | Term context          | Full term with namespace                          | Required | Range    |
+|-------|-----------------------|---------------------------------------------------|----------|----------|
+| title | dc:title              | http://purl.org/dc/terms/title                    | No       | Text     |
+| description | dc:description  | http://purl.org/dc/terms/description              | No       | Text     |
 
 Notes:
 * If present, dc:title is preferred to rdfs:label for presentation and indexing purposes.
@@ -84,6 +84,11 @@ Annotation Set provenance is normally defined through [PAV (Provenance, Authorin
     }
 
 ### Annotation Set Versioning
+
+| JSON  | Term context          | Full term with namespace           | Required | Range    |
+|-------|-----------------------|------------------------------------|----------|----------|
+| previousVersion | pav:previousVersion     | http://purl.org/pav/previousVersion      | No       | URI |
+| version | pav:version     | http://purl.org/pav/version      | No       | Text  |
 
     "previousVersion" : "...",
     "version" : "..."
