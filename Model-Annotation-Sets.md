@@ -35,6 +35,9 @@ Annotation Sets CAN implement the fields here below. If present, they will be co
 | title | dc:title              | http://purl.org/dc/terms/title                    | No       |
 | description | dc:description  | http://purl.org/dc/terms/description              | No       |
 
+Notes:
+* dc:title is preferred to rdfs:label for presentation purposes.
+
 **Custom Properties**
 
 Annotopia can accommodate custom properties. In fact, all the content is stored in standard RDF format. So you can add your application specific fields as desired. Extensions mechanisms will be provide to instruct Annotopia in regards to indexing and presentation layer.
