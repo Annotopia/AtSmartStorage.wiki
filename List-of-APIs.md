@@ -22,6 +22,17 @@ POST /annotationset/ | [POST /annotationset/](POST-annotationset) |
 
 ### /reporting/
 
+Method | Description 
+------|-------
+countAnnotations |  Returns the total of the Annotations
+countAnnotationSets | Returns the total of Annotation Sets
+countAnnotatedResources | Returns the total of annotated Resources
+countAnnotatedInFullResources | Returns the total of annotated Resources annotated as a whole
+countAnnotatedInPartResources | Returns the total of annotated Resources annotated in their parts
+countAnnotationsForEachResource | Returns the total of Annotations for each annotated Resource
+countAnnotationForEachUser | Return the total of annotations produced by each User
+
+
 ### /oa/validate/
 
 Provides validation for Open Annotation content.
