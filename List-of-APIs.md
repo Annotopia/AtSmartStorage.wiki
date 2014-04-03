@@ -20,6 +20,8 @@ Method | Docs | Tests
 GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests GET /annotationset/](TESTS-GET-annotationset) 
 POST /annotationset/ | [POST /annotationset/](POST-annotationset) | 
 
+### /reporting/
+
 ### /oa/validate/
 
 Provides validation for Open Annotation content.
