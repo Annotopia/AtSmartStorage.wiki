@@ -14,7 +14,7 @@ Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
 
     curl -i -X POST http://localhost:8080/s/annotationset \
     -H "Content-Type: application/json" \
-    -d'{"apiKey":"testkey","set":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json","@id":"urn:temp:1","@type":"at:AnnotationSet","label":"Default Set","description":"The default set is created automatically by Domeo when no other set is existing.","createdBy":{"@id":"urn:person:uuid:8a70343d3ec28b86013ec28bd4bc0000","@type": "oaf:Person","foaf:name":"Jon Setter"},"createdAt":"2014-02-17T09:46:11-5000","createdWith":{"@id":"urn:dome:software:id:Domeo-2.0alpha-020","@type":"prov:SoftwareAgent","foaf:name":"Domeo"},"annotations":[{"@id":"urn:temp:7","@type":"oa:Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51-5000","hasBody":{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This is Paolo Ciccarese CV","dc:format":"text/plain"},"hasTarget":{"@id":"urn:temp:8","@type":"oa:SpecificResource","hasSelector":{"@type":"oa:TextQuoteSelector","exact":"senior scientist and software engineer","prefix":"I am a","suffix":", working in the bio-medical informatics field since the year 2000"},"hasSource":{"@id":"http://paolociccarese.info","@type":"dctypes:Text"}}},{"@id":"urn:temp:3","@type":"oa:Annotation","hasBody":{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This is Paolo Ciccarese homepage","dc:format":"text/plain"},"motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51-5000","hasTarget":{"@id":"urn:temp:4","@type":"oa:SpecificResource","hasSelector":{"@type":"oa:TextQuoteSelector","exact":"senior scientist and software engineer","prefix":"I am a","suffix":", working in the bio-medical informatics field since the year 2000"},"hasSource":{"@id":"http://paolociccarese.info","@type":"dctypes:Text"}}}]}}'
+    -d'{"apiKey":"testkey","set":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json","@id":"urn:temp:1","@type":"at:AnnotationSet","label":"Default Set","description":"The default set is created automatically by Domeo when no other set is existing.","createdBy":{"@id":"urn:person:uuid:8a70343d3ec28b86013ec28bd4bc0000","@type": "foaf:Person","foaf:name":"Jon Setter"},"createdAt":"2014-02-17T09:46:11-5000","createdWith":{"@id":"urn:dome:software:id:Domeo-2.0alpha-020","@type":"prov:SoftwareAgent","foaf:name":"Domeo"},"annotations":[{"@id":"urn:temp:7","@type":"oa:Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51-5000","hasBody":[{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This is Paolo Ciccarese CV","dc:format":"text/plain"}],"hasTarget":[{"@id":"urn:temp:8","@type":"oa:SpecificResource","hasSelector":{"@type":"oa:TextQuoteSelector","exact":"senior scientist and software engineer","prefix":"I am a","suffix":", working in the bio-medical informatics field since the year 2000"},"hasSource":{"@id":"http://paolociccarese.info","@type":"dctypes:Text"}}]},{"@id":"urn:temp:3","@type":"oa:Annotation","hasBody":[{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This is Paolo Ciccarese homepage","dc:format":"text/plain"}],"motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51-5000","hasTarget":[{"@id":"urn:temp:4","@type":"oa:SpecificResource","hasSelector":{"@type":"oa:TextQuoteSelector","exact":"senior scientist and software engineer","prefix":"I am a","suffix":", working in the bio-medical informatics field since the year 2000"},"hasSource":{"@id":"http://paolociccarese.info","@type":"dctypes:Text"}}]}]}}'
 
 
 The content is:
@@ -27,16 +27,16 @@ The content is:
         "@type": "at:AnnotationSet",
         "label": "Default Set",
         "description": "The default set is created automatically by Domeo when no other set is existing.",
-        "createdBy":{
-             "@id":"urn:person:uuid:8a70343d3ec28b86013ec28bd4bc0000",
-             "@type": "foaf:Person",
-             "foaf:name":"Jon Setter"
+        "createdBy": {
+            "@id": "urn:person:uuid:8a70343d3ec28b86013ec28bd4bc0000",
+            "@type": "foaf:Person",
+            "foaf:name": "Jon Setter"
         },
         "createdAt": "2014-02-17T09:46:11-5000",
         "createdWith": {
-             "@id":"urn:domeo:software:id:Domeo-2.0alpha-020",
-             "@type":"prov:SoftwareAgent",
-             "foaf:name":"Domeo"
+            "@id": "urn:dome:software:id:Domeo-2.0alpha-020",
+            "@type": "prov:SoftwareAgent",
+            "foaf:name": "Domeo"
         },
         "annotations": [
             {
@@ -51,32 +51,46 @@ The content is:
                 "annotatedAt": "2014-02-17T09:46:11-5000",
                 "serializedBy": "urn:application:domeo",
                 "serializedAt": "2014-02-17T09:46:51-5000",
-                "hasBody": {
-                     "@type": [
-                        "cnt:ContentAsText",
-                        "dctypes:Text"
-                    ],
-                    "cnt:chars": "This is Paolo Ciccarese CV",
-                    "dc:format": "text/plain"
-                },
-                "hasTarget": {
-                    "@id": "urn:temp:8",
-                    "@type": "oa:SpecificResource",
-                    "hasSelector": {
-                        "@type": "oa:TextQuoteSelector",
-                        "exact": "senior scientist and software engineer",
-                        "prefix": "I am a",
-                        "suffix": ", working in the bio-medical informatics field since the year 2000"
-                    },
-                    "hasSource": {
-                        "@id": "http://paolociccarese.info",
-                        "@type": "dctypes:Text"
+                "hasBody": [
+                    {
+                        "@type": [
+                            "cnt:ContentAsText",
+                            "dctypes:Text"
+                        ],
+                        "cnt:chars": "This is Paolo Ciccarese CV",
+                        "dc:format": "text/plain"
                     }
-                }
+                ],
+                "hasTarget": [
+                    {
+                        "@id": "urn:temp:8",
+                        "@type": "oa:SpecificResource",
+                        "hasSelector": {
+                            "@type": "oa:TextQuoteSelector",
+                            "exact": "senior scientist and software engineer",
+                            "prefix": "I am a",
+                            "suffix": ", working in the bio-medical informatics field since the year 2000"
+                        },
+                        "hasSource": {
+                            "@id": "http://paolociccarese.info",
+                            "@type": "dctypes:Text"
+                        }
+                    }
+                ]
             },
             {
                 "@id": "urn:temp:3",
                 "@type": "oa:Annotation",
+                "hasBody": [
+                    {
+                        "@type": [
+                            "cnt:ContentAsText",
+                            "dctypes:Text"
+                        ],
+                        "cnt:chars": "This is Paolo Ciccarese homepage",
+                        "dc:format": "text/plain"
+                    }
+                ],
                 "motivatedBy": "oa:commenting",
                 "annotatedBy": {
                     "@id": "http://orcid.org/0000-0002-5156-2703",
@@ -86,46 +100,25 @@ The content is:
                 "annotatedAt": "2014-02-17T09:46:11-5000",
                 "serializedBy": "urn:application:domeo",
                 "serializedAt": "2014-02-17T09:46:51-5000",
-                "hasBody": {
-                        "@type": [
-                            "cnt:ContentAsText",
-                            "dctypes:Text"
-                        ],
-                        "cnt:chars": "This is Paolo Ciccarese homepage",
-                        "dc:format": "text/plain"
-                    },
-                "hasTarget": {
-                    "@id": "urn:temp:4",
-                    "@type": "oa:SpecificResource",
-                    "hasSelector": {
-                        "@type": "oa:TextQuoteSelector",
-                        "exact": "senior scientist and software engineer",
-                        "prefix": "I am a",
-                        "suffix": ", working in the bio-medical informatics field since the year 2000"
-                    },
-                    "hasSource": {
-                        "@id": "http://paolociccarese.info",
-                        "@type": "dctypes:Text"
+                "hasTarget": [
+                    {
+                        "@id": "urn:temp:4",
+                        "@type": "oa:SpecificResource",
+                        "hasSelector": {
+                            "@type": "oa:TextQuoteSelector",
+                            "exact": "senior scientist and software engineer",
+                            "prefix": "I am a",
+                            "suffix": ", working in the bio-medical informatics field since the year 2000"
+                        },
+                        "hasSource": {
+                            "@id": "http://paolociccarese.info",
+                            "@type": "dctypes:Text"
+                        }
                     }
-                }
+                ]
             }
         ]
     }
-    }
-
-#### Success (200)
-
-Saved
-
-    {
-        "status": "success",
-        "result": {
-            "duration": "57ms",   // Total duration of the task
-            "total": "0",         // Total saved items
-            "items": [
-                ... items ...     // Saved items with updated IDs
-            ]
-        }
     }
 
 No content
