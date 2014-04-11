@@ -12,6 +12,7 @@ tgtUrl | If specified, this will limit the results to the Annotation Set that ar
 tgtFgt | If true, this will include in the results the Annotation Set that are targeting a fragment of the specified URL | true | yes
 tgtExt | If true the results will include annotations of the same content but different URLs (known IDs and other techniques will be used to determine if the content is the same) | false | no
 tgtIds | If specified, this will limit the results to the Annotation Set that are targeting content identified by known IDs. Multiple IDs can be specified as a map. | none | no
+outCmd | This determines the kind of JSON-LD post processing. Possible values are 'none', 'context', 'frame'. The framing algorithm is currently not supporting Named Graphs* and therefore 'frame' is currently incompatible with 'incGph' set to 'true' | none | yes
 flavor | If specified, this will influence the returned format. | OA | no
 
 Where OA is [Open Annotation Model](http://www.openannotation.org/spec/core/).
