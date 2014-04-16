@@ -18,7 +18,7 @@ PUT /annotation/ |  [Docs PUT /annotation/](PUT-annotation) | [Tests PUT /annota
 Method | Docs | Tests 
 ------|-------|-------------
 GET /annotationset/ |  [Docs GET /annotationset/](GET--annotationset) | [Tests GET /annotationset/](TESTS-GET-annotationset) 
-POST /annotationset/ | | [POST /annotationset/](POST-annotationset) | 
+POST /annotationset/ | | [Tests POST /annotationset/](POST-annotationset) | 
 
 ### /reporting/
 
