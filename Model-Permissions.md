@@ -17,3 +17,21 @@ Following the example of the [Annotator.js permissions plugin](http://docs.annot
 Where:
 * IDs can be IDs of users and/or groups.
 * an empty array (no IDs) means that anyone can perform that action.  
+
+## Examples
+
+### Fully public annotation
+
+Everyone can see the annotation but only the author can update (edit), delete or administer the annotation.
+
+    {
+        ...
+        "@type": "oa:Annotation",
+        ...
+        "permissions": {
+            "read": [],
+            "admin": ['userauthorid'],
+            "update": ['userauthorid'],
+            "delete": ['userauthorid']
+        }
+    }
