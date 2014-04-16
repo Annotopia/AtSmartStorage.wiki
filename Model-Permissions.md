@@ -27,20 +27,6 @@ Where:
 
 ## Examples
 
-### Fully public annotation (not recommended)
-
-    {
-        ...
-        "@type": "oa:Annotation",
-        ...
-        "permissions": {
-            "read": [],
-            "admin": [],
-            "update": [],
-            "delete": []
-        }
-    }
-
 ### Controlled public annotation (default)
 
 Everyone can see the annotation but only the author can update (edit), delete or administer the annotation.
@@ -62,3 +48,18 @@ Everyone can see the annotation but only the author can update (edit), delete or
             "delete": ["http://orcid.org/0000-0002-5156-2703"]
         }
     }
+
+### Fully public annotation (not recommended)
+
+    {
+        ...
+        "@type": "oa:Annotation",
+        ...
+        "permissions": {
+            "read": [],
+            "admin": [],
+            "update": [],
+            "delete": []
+        }
+    }
+
