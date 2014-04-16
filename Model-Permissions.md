@@ -63,3 +63,22 @@ Everyone can see the annotation but only the author can update (edit), delete or
         }
     }
 
+### Private annotation
+
+    {
+        ...
+        "@type": "oa:Annotation",
+        ...
+        "annotatedAt": {
+            "@id": "http://orcid.org/0000-0002-5156-2703",
+            "@type": "http://xmlns.com/foaf/0.1/Person",
+            "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+        },
+        ...
+        "permissions": {
+            "read": ["http://orcid.org/0000-0002-5156-2703"],
+            "admin": ["http://orcid.org/0000-0002-5156-2703"],
+            "update": ["http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["http://orcid.org/0000-0002-5156-2703"]
+        }
+    }
