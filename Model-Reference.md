@@ -4,7 +4,7 @@
 * [Annotation Sets (with Annotopia Sets)](Model-Annotation-Sets)
 
 More
-* [Permissions](Model-Permissions)
+* [Permissions (access control)](Model-Permissions)
 * Licensing
 
 ### Supported Extensions
