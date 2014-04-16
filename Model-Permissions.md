@@ -51,6 +51,8 @@ Everyone can see the annotation but only the author can update (edit), delete or
 
 ### Fully public annotation (not recommended)
 
+Everyone can see, update (edit), delete or administer the annotation.
+
     {
         ...
         "@type": "oa:Annotation",
@@ -64,6 +66,8 @@ Everyone can see the annotation but only the author can update (edit), delete or
     }
 
 ### Private annotation
+
+Only the user who created the annotation can see, update (edit), delete or administer the annotation.
 
     {
         ...
