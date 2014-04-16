@@ -49,6 +49,8 @@ Everyone can see the annotation but only the author can update (edit), delete or
         }
     }
 
+**Note**: If no permission is defined for an annotation, the permissions will be sat up as 'Controlled public annotation'. 
+
 ### Fully public annotation (not recommended)
 
     {
