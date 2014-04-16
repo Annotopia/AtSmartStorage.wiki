@@ -27,9 +27,7 @@ Where:
 
 ## Examples
 
-### Fully public annotation
-
-Everyone can see the annotation but only the author can update (edit), delete or administer the annotation.
+### Fully public annotation (not recommended)
 
     {
         ...
@@ -37,8 +35,30 @@ Everyone can see the annotation but only the author can update (edit), delete or
         ...
         "permissions": {
             "read": [],
-            "admin": ['userauthorid'],
-            "update": ['userauthorid'],
-            "delete": ['userauthorid']
+            "admin": [],
+            "update": [],
+            "delete": []
+        }
+    }
+
+### Controlled public annotation (default)
+
+Everyone can see the annotation but only the author can update (edit), delete or administer the annotation.
+
+    {
+        ...
+        "@type": "oa:Annotation",
+        ...
+        "annotatedAt": {
+            "@id": "http://orcid.org/0000-0002-5156-2703",
+            "@type": "http://xmlns.com/foaf/0.1/Person",
+            "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+        },
+        ...
+        "permissions": {
+            "read": [],
+            "admin": ["http://orcid.org/0000-0002-5156-2703"],
+            "update": ["http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["http://orcid.org/0000-0002-5156-2703"]
         }
     }
