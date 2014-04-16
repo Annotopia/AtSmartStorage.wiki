@@ -2,10 +2,10 @@ Smart Storage supports access control by allowing each annotation to carry the p
 
 Following the example of the [Annotator.js permissions plugin](http://docs.annotatorjs.org/en/latest/plugins/permissions.html), Smart Storage allows for four levels of permissions:
 
-* read: Who can view the annotation
-* update: Who can edit the annotation
-* delete: Who can delete the annotation
-* admin: Who can change these permissions on the annotation
+* **read**: Who can view the annotation
+* **update**: Who can edit the annotation
+* **delete**: Who can delete the annotation
+* **admin**: Who can change these permissions on the annotation
 
 So the permissions can be specified as follows:
 
