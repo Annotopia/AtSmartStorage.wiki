@@ -1,6 +1,6 @@
 Smart Storage supports access control by allowing each annotation to carry the permission info that determines who can see, comment on or edit that annotation. 
 
-The permissions can be specified as follows
+Following the example of the [Annotator.js permissions plugin](http://docs.annotatorjs.org/en/latest/plugins/permissions.html) The permissions can be specified as follows
 
     {
         ...
