@@ -5,6 +5,7 @@ Parameter | Description | Default | Impl
 ----|------|----|----
 **apiKey** | **The application assigned apikey. The API calls are available only for registered and authorized applications.** | **REQUIRED** | **YES**
 **set** |  **The Annotation Set content**  | **REQUIRED** | **YES**
+outCmd | This determines the kind of JSON-LD post processing before the saved objects are returned to the client. Possible values are 'none', 'context', 'frame'. The framing algorithm is currently not supporting Named Graphs* and therefore 'frame' is currently incompatible with 'incGph' set to 'true' | none | yes
 validate | If 'ON' the software will go through the appropriate validation algorithm before being stored | OFF | no
 flavor | If specified, this will influence the validation process. | OA | no
 
