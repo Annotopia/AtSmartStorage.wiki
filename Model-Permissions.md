@@ -35,8 +35,8 @@ Everyone can see the annotation but only the author can update (edit), delete or
         ...
         "annotatedAt": {
             "@id": "http://orcid.org/0000-0002-5156-2703",
-            "@type": "http://xmlns.com/foaf/0.1/Person",
-            "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+            "@type": "foaf:Person",
+            "name": "Paolo Ciccarese"
         },
         ...
         "permissions": {
@@ -75,8 +75,8 @@ Only the user who created the annotation can see, update (edit), delete or admin
         ...
         "annotatedAt": {
             "@id": "http://orcid.org/0000-0002-5156-2703",
-            "@type": "http://xmlns.com/foaf/0.1/Person",
-            "http://xmlns.com/foaf/0.1/name": "Paolo Ciccarese"
+            "@type": "foaf:Person",
+            "name": "Paolo Ciccarese"
         },
         ...
         "permissions": {
