@@ -5,6 +5,7 @@ Following the example of the [Annotator.js permissions plugin](http://docs.annot
 * **read**: Who can view the annotation
 * **update**: Who can edit the annotation
 * **delete**: Who can delete the annotation
+* **comment**: Who can comment on the annotation
 * **admin**: Who can change these permissions on the annotation
 
 So the permissions can be specified as follows:
