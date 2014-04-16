@@ -25,8 +25,6 @@ Where:
 * IDs can be IDs of users and/or groups.
 * an empty array (no IDs) means that anyone can perform that action.  
 
-## Examples
-
 ### Controlled public annotation (default)
 
 Everyone can see the annotation but only the author can update (edit), delete or administer the annotation.
