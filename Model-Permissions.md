@@ -86,3 +86,7 @@ Only the user who created the annotation can see, update (edit), delete or admin
             "delete": ["http://orcid.org/0000-0002-5156-2703"]
         }
     }
+
+### Group annotation
+
+...
