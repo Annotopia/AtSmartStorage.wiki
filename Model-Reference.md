@@ -3,5 +3,9 @@
 * [Annotation (with Open Annotation)](http://www.openannotation.org/spec/core/)
 * [Annotation Sets (with Annotopia Sets)](Model-Annotation-Sets)
 
+More
+* [Permissions](Model-Permissions)
+* Licensing
+
 ### Supported Extensions
 
