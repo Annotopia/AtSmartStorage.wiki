@@ -7,9 +7,11 @@ Following the example of the [Annotator.js permissions plugin](http://docs.annot
         "@type": "oa:Annotation",
         ...
         "permissions": {
-            "read": [..ids..],
-            "admin": [..ids..],
-            "update": [..ids..],
-            "delete": [..ids..]
+            "read": [..IDs..],
+            "admin": [..IDs..],
+            "update": [..IDs..],
+            "delete": [..IDs..]
         }
     }
+
+Note, an empty array (no IDs) means that anyone can perform that action.  
