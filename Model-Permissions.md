@@ -14,4 +14,6 @@ Following the example of the [Annotator.js permissions plugin](http://docs.annot
         }
     }
 
-Note, an empty array (no IDs) means that anyone can perform that action.  
+Where:
+* IDs can be IDs of users and/or groups.
+* an empty array (no IDs) means that anyone can perform that action.  
