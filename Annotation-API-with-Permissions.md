@@ -2,7 +2,7 @@
 
 In order to add permissions to new annotation (see: [Model Permissions](Model-Permissions))), we just need to add the permission polices to the annotation message.
 
-For instance, if the annotation is private we would add the section:
+For instance, if the annotation is private we would add the following section (where the user identified by the URI http://orcid.org/0000-0002-5156-2703 is the same user that created the annotation):
 
     "permissions": {
         "read": ["user:http://orcid.org/0000-0002-5156-2703"],
