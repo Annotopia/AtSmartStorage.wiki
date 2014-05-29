@@ -43,10 +43,10 @@ Everyone can see the annotation but only the author can update (edit), delete or
         ...
         "permissions": {
             "read": [],
-            "admin": ["http://orcid.org/0000-0002-5156-2703"],
-            "update": ["http://orcid.org/0000-0002-5156-2703"],
-            "delete": ["http://orcid.org/0000-0002-5156-2703"],
-            "delete": ["http://orcid.org/0000-0002-5156-2703"]
+            "admin": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "update": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["user:http://orcid.org/0000-0002-5156-2703"]
         }
     }
 
@@ -84,11 +84,11 @@ Only the user who created the annotation can see, update (edit), delete or admin
         },
         ...
         "permissions": {
-            "read": ["http://orcid.org/0000-0002-5156-2703"],
-            "admin": ["http://orcid.org/0000-0002-5156-2703"],
-            "update": ["http://orcid.org/0000-0002-5156-2703"],
-            "delete": ["http://orcid.org/0000-0002-5156-2703"],
-            "comment": ["http://orcid.org/0000-0002-5156-2703"]
+            "read": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "admin": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "update": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "comment": ["user:http://orcid.org/0000-0002-5156-2703"]
         }
     }
 
