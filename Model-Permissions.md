@@ -18,7 +18,8 @@ So the permissions can be specified as follows:
             "read": [..IDs..],
             "admin": [..IDs..],
             "update": [..IDs..],
-            "delete": [..IDs..]
+            "delete": [..IDs..],
+            "comment": [..IDs..]
         }
     }
 
@@ -44,6 +45,7 @@ Everyone can see the annotation but only the author can update (edit), delete or
             "read": [],
             "admin": ["http://orcid.org/0000-0002-5156-2703"],
             "update": ["http://orcid.org/0000-0002-5156-2703"],
+            "delete": ["http://orcid.org/0000-0002-5156-2703"],
             "delete": ["http://orcid.org/0000-0002-5156-2703"]
         }
     }
@@ -62,7 +64,8 @@ Everyone can see, update (edit), delete or administer the annotation.
             "read": [],
             "admin": [],
             "update": [],
-            "delete": []
+            "delete": [],
+            "comment": []
         }
     }
 
@@ -84,7 +87,8 @@ Only the user who created the annotation can see, update (edit), delete or admin
             "read": ["http://orcid.org/0000-0002-5156-2703"],
             "admin": ["http://orcid.org/0000-0002-5156-2703"],
             "update": ["http://orcid.org/0000-0002-5156-2703"],
-            "delete": ["http://orcid.org/0000-0002-5156-2703"]
+            "delete": ["http://orcid.org/0000-0002-5156-2703"],
+            "comment": ["http://orcid.org/0000-0002-5156-2703"]
         }
     }
 
