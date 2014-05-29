@@ -94,4 +94,23 @@ Only the user who created the annotation can see, update (edit), delete or admin
 
 ### Group annotation
 
-...
+Everyone in the group can see, update (edit), and comment on the annotation. Only the creator can administer and delete:
+
+    {
+        ...
+        "@type": "oa:Annotation",
+        ...
+        "annotatedAt": {
+            "@id": "http://orcid.org/0000-0002-5156-2703",
+            "@type": "foaf:Person",
+            "name": "Paolo Ciccarese"
+        },
+        ...
+        "permissions": {
+            "read": ["group:043773d146297744014629775ea40013"],
+            "admin": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "update": ["group:043773d146297744014629775ea40013"],
+            "delete": ["user:http://orcid.org/0000-0002-5156-2703"],
+            "comment": ["group:043773d146297744014629775ea40013"]
+        }
+    }
