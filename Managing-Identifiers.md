@@ -8,6 +8,6 @@ Besides the PDFs versions of the same article, the paper can be found in HTML fo
 
 We know that the same content can be identified through identifiers:
 * DOI ([Digital Object Identifier](http://www.doi.org)) 10.1186/2041-1480-2-S2-S4
-* PMID 21624159
-* PMCID PMC3102893
-* PII 2041-1480-2-S2-S4
+* PMID (PubMed ID) 21624159
+* PMCID (PubMed Central ID) PMC3102893
+* PII ([Publisher Item Identifier](http://en.wikipedia.org/wiki/Publisher_Item_Identifier)) 2041-1480-2-S2-S4
