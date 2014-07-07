@@ -7,7 +7,7 @@ Besides the PDFs versions of the same article, the paper can be found in HTML fo
 * [Journal of Biomedical Semantics](http://www.jbiomedsem.com/content/2/S2/S4)
 
 We know that the same content can be identified through identifiers:
-* DOI
-* PMID
-* PMCID
-* PII
+* DOI ([Digital Object Identifier](http://www.doi.org)) 10.1186/2041-1480-2-S2-S4
+* PMID 21624159
+* PMCID PMC3102893
+* PII 2041-1480-2-S2-S4
