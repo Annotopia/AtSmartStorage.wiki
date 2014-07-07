@@ -15,13 +15,19 @@ We know that the same content can be identified through identifiers:
 * PMCID (PubMed Central ID) PMC3102893
 * PII ([Publisher Item Identifier](http://en.wikipedia.org/wiki/Publisher_Item_Identifier)) 2041-1480-2-S2-S4
 
-In order to take into account all the available identifiers, it is possible to include in the annotation target the additional information:
+In order to take into account all the available identifiers, it is possible to include in the annotation target the additional information. So if the client is annotating the PubMed Central version of the document, the target will be identified by:
 
+    ...
     "hasSource": {
         "@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
         "@type": "dctypes:Text"
-        "hasIdentifier" : [
-                 { "hasPubmedId": "" }
+        "fabio:isManifestationOf" : [
+            { 
+                "prism:doi": "10.1186/2041-1480-2-S2-S4",
+                "fabio:hasPII":"2041-1480-2-S2-S4",
+                "fabio:hasPubMedCentralId":"PMC3102893",
+                "fabio:hasPubMedId":"21624159",
+            }
         ]
     }
 
