@@ -2,7 +2,12 @@ One aspect related to annotation interoperability is related to the management o
 
 For example, let's consider the paper about Annotation Ontology: Ciccarese P, Ocana M, Castro LJG, Das S, Clark, T. _An open annotation ontology for science on web 3.0_. J Biomed Semantics 2011, 2(Suppl 2):S4 (17 May 2011) [doi:10.1186/2041-1480-2-S2-S4] 
 
-The paper can be found in HTML format at least in these two locations: 
+Besides the PDFs versions of the same article, the paper can be found in HTML format at least in these two locations: 
 * [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/)
 * [Journal of Biomedical Semantics](http://www.jbiomedsem.com/content/2/S2/S4)
-moreover, it is possible to retrieve PDFs versions of the same article. 
+
+We know that the same content can be identified through identifiers:
+* DOI
+* PMID
+* PMCID
+* PII
