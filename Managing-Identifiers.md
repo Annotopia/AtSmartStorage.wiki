@@ -11,3 +11,15 @@ We know that the same content can be identified through identifiers:
 * PMID (PubMed ID) 21624159
 * PMCID (PubMed Central ID) PMC3102893
 * PII ([Publisher Item Identifier](http://en.wikipedia.org/wiki/Publisher_Item_Identifier)) 2041-1480-2-S2-S4
+
+In order to take into account all the available identifiers, it is possible to include in the annotation target the additional information:
+
+    "hasSource": {
+        "@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
+        "@type": "dctypes:Text"
+        "hasIdentifier" : [
+                 { "hasPubmedId": "" }
+        ]
+    }
+
+Annotopia will map all the IDs to the available URLs so that when performing the GET it will be possible to retrieve annotation via both URLs or IDs.
