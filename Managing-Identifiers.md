@@ -21,14 +21,13 @@ In order to take into account all the available identifiers, it is possible to i
     "hasSource": {
         "@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
         "@type": "dctypes:Text"
-        "fabio:isManifestationOf" : [
-            { 
-                "prism:doi": "10.1186/2041-1480-2-S2-S4",
-                "fabio:hasPII":"2041-1480-2-S2-S4",
-                "fabio:hasPubMedCentralId":"PMC3102893",
-                "fabio:hasPubMedId":"21624159",
-            }
-        ]
+        "fabio:isManifestationOf" : 
+        { 
+            "prism:doi": "10.1186/2041-1480-2-S2-S4",
+            "fabio:hasPII":"2041-1480-2-S2-S4",
+            "fabio:hasPubMedCentralId":"PMC3102893",
+            "fabio:hasPubMedId":"21624159",
+        }
     }
 
 Annotopia will map all the IDs to the available URLs so that when performing the GET it will be possible to retrieve annotation via both URLs or IDs.
