@@ -55,7 +55,7 @@ Annotopia will map all the IDs to the available URLs so that when performing the
 			"cnt:chars": "This paper is about Annotation Ontology (AO)",
 			"dc:format": "text/plain"
 		},
-		"hasSource": {
+		"hasTarget": {
 			"@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
 			"@type": "dctypes:Text",
 			"http://purl.org/spar/fabio#isManifestationOf": {
@@ -69,4 +69,4 @@ Annotopia will map all the IDs to the available URLs so that when performing the
 
 or, in one single line:
   
-    {"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:001","@type":"http://www.w3.org/ns/oa#Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST","hasBody":{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This paper is about Annotation Ontology (AO)","dc:format":"text/plain"},"hasSource":{"@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/","@type":"dctypes:Text","http://purl.org/spar/fabio#isManifestationOf":{"prism:doi":"10.1186/2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPII":"2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPubMedCentralId":"PMC3102893","http://purl.org/spar/fabio#hasPubMedId":"21624159"}}}
+    {"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:001","@type":"http://www.w3.org/ns/oa#Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST","hasBody":{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"This paper is about Annotation Ontology (AO)","dc:format":"text/plain"},"hasTarget":{"@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/","@type":"dctypes:Text","http://purl.org/spar/fabio#isManifestationOf":{"prism:doi":"10.1186/2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPII":"2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPubMedCentralId":"PMC3102893","http://purl.org/spar/fabio#hasPubMedId":"21624159"}}}
