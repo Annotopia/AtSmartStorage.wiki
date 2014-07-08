@@ -21,7 +21,7 @@ In order to take into account all the available identifiers, it is possible to i
     "hasSource": {
         "@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
         "@type": "dctypes:Text",
-        "fabio:isManifestationOf" : 
+        "frbr:embodimentOf" : 
         { 
             "prism:doi": "10.1186/2041-1480-2-S2-S4",
             "fabio:hasPII":"2041-1480-2-S2-S4",
@@ -58,7 +58,7 @@ Annotopia will map all the IDs to the available URLs so that when performing the
 		"hasTarget": {
 			"@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
 			"@type": "dctypes:Text",
-			"http://purl.org/spar/fabio#isManifestationOf": {
+			"http://purl.org/vocab/frbr/core#embodimentOf": {
 				"http://prismstandard.org/namespaces/basic/2.0/doi": "10.1186/2041-1480-2-S2-S4",
 				"http://purl.org/spar/fabio#hasPII": "2041-1480-2-S2-S4",
 				"http://purl.org/spar/fabio#hasPubMedCentralId": "PMC3102893",
