@@ -73,3 +73,11 @@ Which returns something like
   } ]
 }]}}
 ```
+
+### Deleting the comment
+For deleting the comment it is necessary to call a DELETE passing the URI of the annotation do be deleted as an argument.
+```
+curl -i -X DELETE http://localhost:8090/s/annotation \
+    -H "Content-Type: application/json" \
+    -d'{"apiKey":"testkey","uri":"http://localhost:8090/s/annotation/ECDDC23C-FC40-4CF1-9A20-DC5750454B62"}'
+```
