@@ -39,6 +39,7 @@ Which returns:
     "serializedBy" : "urn:application:domeo"
   } ]
 }]}}
+```
 
 ### Editing the comment
 ```
