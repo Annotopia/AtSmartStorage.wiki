@@ -40,11 +40,12 @@ http://localhost:8090/s/annotation/ECDDC23C-FC40-4CF1-9A20-DC5750454B62
 And we use it to compose the following message that consists in a PUT for updating the set.
 
 ### Updating the comment
-'''
+```
 curl -i -X PUT http://localhost:8090/s/annotation \
     -H "Content-Type: application/json" \
     -d'{"apiKey":"testkey","outCmd":"frame", "validate":"ON", "flavor":"OA", "item":{"@context":"https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json" ,"@id" : "http://localhost:8090/s/annotation/ECDDC23C-FC40-4CF1-9A20-DC5750454B62","@type"  : "http://www.w3.org/ns/oa#Annotation","motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-02-17T09:46:11EST","serializedBy":"urn:application:domeo","serializedAt":"2014-02-17T09:46:51EST", "hasBody" : {"@type" : ["cnt:ContentAsText", "dctypes:Text"],"cnt:chars": "This is Paolo Ciccarese''s Resume","dc:format": "text/plain"},"hasTarget" : "http://paolociccarese.info"}}'
-'''
+```
+
 Which returns something like
 ```
 { 
