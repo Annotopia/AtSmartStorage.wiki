@@ -1,0 +1,1 @@
+The following is used to test the update when an editing of an annotation body (Comment) is performed in Domeo.
