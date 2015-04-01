@@ -5,7 +5,7 @@ New AnnotationSet can be sent to Annotopia through a complete POST with all the 
 An existing AnnotationSet can be updated through a complete PUT. The stored AnnotationSet is replaced by the update. Previously existing items that are not present in the update are basically deleted.
 
 ## DELETE /AnnotationSet
-Deletes the AnnotationSet from the storage (not sure about this, especially for the public sets that could be wiped out by a single user).
+Deletes the AnnotationSet from the storage (not sure about this, especially for the public sets that could be wiped out by a single user...unless all the Annotations have been created by the user that is deleting).
 
 ## POST /AnnotationInSet
 It allows to add a new Annotation to an existing set.
