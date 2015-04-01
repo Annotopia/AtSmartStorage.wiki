@@ -1,0 +1,5 @@
+POST (AnnotationSet). New AnnotationSet can be sent to Annotopia through a complete POST with all the annotation items that need to be saved. Annotqopia provides stable URIs for set and for the items.
+
+PUT (AnnotationSet). An existing AnnotationSet can be updated through a complete PUT. The stored AnnotationSet is replaced by the update. Previously existing items that are not present in the update are basically deleted.
+
+PUT (AnnotationInSet or a similar name). This PUT aims at updating a set just by uploading only the Annotation that have been changed (maybe wrapped up by the set details so that we can also update the set details? - This would be the mechanism used by Domeo to update the sets to avoid sending back and forth all the unchanged annotations within a set.
