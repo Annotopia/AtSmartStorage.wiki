@@ -7,8 +7,11 @@ An existing AnnotationSet can be updated through a complete PUT. The stored Anno
 ## DELETE /AnnotationSet
 Deletes the AnnotationSet from the storage (not sure about this, especially for the public sets that could be wiped out by a single user).
 
-## POST /AnnotationInsSet
+## POST /AnnotationInSet
 It allows to add a new Annotation to an existing set.
 
 ## PUT /AnnotationInSet 
 This PUT aims at updating a set just by uploading only the Annotation that have been changed (maybe wrapped up by the set details so that we can also update the set details?). This would be the mechanism used by Domeo to update the sets to avoid sending back and forth all the unchanged annotations within a set.
+
+## DELETE /AnnotationInSet
+Removes an existing Annotation from an existing AnnotationSet
