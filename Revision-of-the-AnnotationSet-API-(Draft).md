@@ -13,5 +13,7 @@ It allows to add a new Annotation to an existing set.
 ## PUT /AnnotationInSet 
 This PUT aims at updating a set just by uploading only the Annotation that have been changed (maybe wrapped up by the set details so that we can also update the set details?). This would be the mechanism used by Domeo to update the sets to avoid sending back and forth all the unchanged annotations within a set.
 
+Or should the update of the details of the Set handled by a different call.
+
 ## DELETE /AnnotationInSet
 Removes an existing Annotation from an existing AnnotationSet
