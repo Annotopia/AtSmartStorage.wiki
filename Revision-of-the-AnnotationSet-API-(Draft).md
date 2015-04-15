@@ -12,7 +12,7 @@ Deletes the AnnotationSet from the storage (not sure about this, especially for 
 
 This will actually be shaped as
 ```
-/annotationset/{id}/annotation/{id}
+/annotationset/{set}/annotation/{ann}
 ```
 
 ### POST 
