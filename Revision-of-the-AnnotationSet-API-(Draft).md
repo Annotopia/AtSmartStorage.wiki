@@ -9,6 +9,12 @@ An existing AnnotationSet can be updated through a complete PUT. The stored Anno
 Deletes the AnnotationSet from the storage (not sure about this, especially for the public sets that could be wiped out by a single user...unless all the Annotations have been created by the user that is deleting).
 
 ## /AnnotationInSet
+
+This will actually be shaped as
+```
+/annotationset/{id}/annotation/{id}
+```
+
 ### POST 
 It allows to add a new Annotation to an existing set.
 
