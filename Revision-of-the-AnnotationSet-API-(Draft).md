@@ -21,7 +21,8 @@ It allows to add a new Annotation to an existing set.
 curl example:
 ```
 curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66" \ 
-        -H "Content-Type: application/json" -X POST http://localhost:8090/s/annotation \ 
+        -H "Content-Type: application/json" \
+        -X POST http://localhost:8090/s/annotation \ 
         -d@/path/to/annotation-body.json
 ```
 
