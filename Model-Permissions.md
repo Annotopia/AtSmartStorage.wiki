@@ -46,7 +46,7 @@ Everyone can see the annotation but only the author can update (edit), delete or
             "admin": ["user:http://orcid.org/0000-0002-5156-2703"],
             "update": ["user:http://orcid.org/0000-0002-5156-2703"],
             "delete": ["user:http://orcid.org/0000-0002-5156-2703"],
-            "delete": ["user:http://orcid.org/0000-0002-5156-2703"]
+            "comment": ["user:http://orcid.org/0000-0002-5156-2703"]
         }
     }
 
