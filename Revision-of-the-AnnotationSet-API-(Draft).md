@@ -5,6 +5,13 @@ New AnnotationSet can be sent to Annotopia through a complete POST with all the 
 ### PUT 
 An existing AnnotationSet can be updated through a complete PUT. The stored AnnotationSet is replaced by the update. Previously existing items that are not present in the update are basically deleted.
 
+```
+curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66" \ 
+        -H "Content-Type: application/json" \
+        -X PUT http://localhost:8090/s/annotationset/A1AE5DCC-9971-4E34-953D-A441FD6AC476/annotations \ 
+        -d@/path/to/annotation-set.json
+```
+
 ```json
 {
    "@context":"https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
