@@ -6,7 +6,6 @@ PREFIX ao: <http://www.w3.org/ns/oa#>
 SELECT DISTINCT ?g {
   GRAPH ?g
   {  
-     ?s ?p ?o . 
      <http://localhost:8090/s/annotation/6A10C842-4E50-4381-A667-CE48C307017B> rdfs:type ao:Annotation .  
   }
 }
