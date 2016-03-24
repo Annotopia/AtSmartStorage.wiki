@@ -15,7 +15,7 @@ SELECT DISTINCT ?g {
 }
 ```
 
-#### Get graphs that contains an annotation with a Micropublication for an article
+#### Query by article DOI 
 ```
 PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX oa: <http://www.w3.org/ns/oa#> 
@@ -29,7 +29,7 @@ SELECT DISTINCT ?g {
      ?a oa:hasTarget ?target .
      ?target oa:hasSource ?source .
      ?source <http://purl.org/vocab/frbr/core#embodimentOf> ?e .
-     ?e <http://purl.org/spar/fabio#hasPubMedId> '10679938'.
+     ?e <http://prismstandard.org/namespaces/basic/2.0/doi> '10.1002/(SICI)1098-1004(200003)15:3<228::AID-HUMU3>3.0.CO;2-9'.
      ?a oa:hasBody ?body .
      ?body rdfs:type mp:Micropublication  .
   }
