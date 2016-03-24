@@ -1,0 +1,32 @@
+#### Get graph that contains a specific annotation
+```
+PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX ao: <http://www.w3.org/ns/oa#> 
+
+SELECT DISTINCT ?g {
+  GRAPH ?g
+  {  
+     ?s ?p ?o . 
+     <http://localhost:8090/s/annotation/6A10C842-4E50-4381-A667-CE48C307017B> rdfs:type ao:Annotation .  
+  }
+}
+
+```
+
+#### Get graph that contains annotation for an article
+```
+PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX oa: <http://www.w3.org/ns/oa#> 
+
+SELECT DISTINCT ?g {
+  GRAPH ?g
+  {  
+     ?s ?p ?o . 
+     ?a rdfs:type oa:Annotation . 
+     ?a oa:hasTarget ?target .
+     ?target oa:hasSource ?source .
+     ?source <http://purl.org/vocab/frbr/core#embodimentOf> ?e .
+     ?e <http://purl.org/spar/fabio#hasPubMedId>  '10679938'.
+  }
+}
+```
