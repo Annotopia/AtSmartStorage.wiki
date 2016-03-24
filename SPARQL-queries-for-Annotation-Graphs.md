@@ -25,7 +25,7 @@ SELECT DISTINCT ?g {
      ?a oa:hasTarget ?target .
      ?target oa:hasSource ?source .
      ?source <http://purl.org/vocab/frbr/core#embodimentOf> ?e .
-     ?e <http://purl.org/spar/fabio#hasPubMedId>  '10679938'.
+     ?e <http://purl.org/spar/fabio#hasPubMedId> '10679938'.
   }
 }
 ```
