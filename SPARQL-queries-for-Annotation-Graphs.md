@@ -21,7 +21,6 @@ PREFIX oa: <http://www.w3.org/ns/oa#>
 SELECT DISTINCT ?g {
   GRAPH ?g
   {  
-     ?s ?p ?o . 
      ?a rdfs:type oa:Annotation . 
      ?a oa:hasTarget ?target .
      ?target oa:hasSource ?source .
