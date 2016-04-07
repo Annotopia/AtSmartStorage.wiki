@@ -1,3 +1,16 @@
+#### Retrieve all triples of a given graph
+```
+PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX oa: <http://www.w3.org/ns/oa#> 
+
+SELECT ?s ?p ?o {
+  GRAPH <http://localhost:8090/s/graph/0EE589F5-E0AC-4532-8AC6-E19B6B9D87E5>
+ {  
+     ?s ?p ?o . 
+ }
+}
+```
+
 #### Get graph that contains a specific annotation
 ```
 PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
