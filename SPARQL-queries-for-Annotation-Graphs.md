@@ -4,7 +4,7 @@ PREFIX rdfs: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX oa: <http://www.w3.org/ns/oa#> 
 
 SELECT ?s ?p ?o {
-  GRAPH <http://localhost:8090/s/graph/0EE589F5-E0AC-4532-8AC6-E19B6B9D87E5>
+  GRAPH <GRAPH-URI>
  {  
      ?s ?p ?o . 
  }
@@ -19,7 +19,7 @@ PREFIX ao: <http://www.w3.org/ns/oa#>
 SELECT DISTINCT ?g {
   GRAPH ?g
   {  
-     <http://localhost:8090/s/annotation/6A10C842-4E50-4381-A667-CE48C307017B> rdfs:type ao:Annotation .  
+     <ANNOTATION-URI> rdfs:type ao:Annotation .  
   }
 }
 
@@ -34,7 +34,7 @@ SELECT * {
   GRAPH ?g
   {  
     ?s ?p ?o . 
-    <http://localhost:8090/s/annotation/6A10C842-4E50-4381-A667-CE48C307017B> rdfs:type ao:Annotation . 
+    <ANNOTATION-URI> rdfs:type ao:Annotation . 
   }
 }
 ```
